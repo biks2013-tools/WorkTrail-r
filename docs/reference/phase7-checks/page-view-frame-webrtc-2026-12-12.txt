@@ -1,0 +1,5 @@
+loaded, guards in place
+page says: {"rtc":"main TypeError"}
+page says: {"rtc":"frame TypeError"}
+page says: {"added":"x"}
+END

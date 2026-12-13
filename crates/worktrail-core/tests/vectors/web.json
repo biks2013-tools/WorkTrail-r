@@ -1,0 +1,2301 @@
+{
+ "addresses": [
+  [
+   "8.8.8.8",
+   true
+  ],
+  [
+   "93.184.216.34",
+   true
+  ],
+  [
+   "2606:4700:4700::1111",
+   true
+  ],
+  [
+   "::ffff:8.8.8.8",
+   true
+  ],
+  [
+   "127.0.0.1",
+   false
+  ],
+  [
+   "10.1.2.3",
+   false
+  ],
+  [
+   "172.16.0.1",
+   false
+  ],
+  [
+   "172.31.255.255",
+   false
+  ],
+  [
+   "192.168.0.1",
+   false
+  ],
+  [
+   "169.254.169.254",
+   false
+  ],
+  [
+   "100.64.0.1",
+   false
+  ],
+  [
+   "0.0.0.0",
+   false
+  ],
+  [
+   "224.0.0.1",
+   false
+  ],
+  [
+   "255.255.255.255",
+   false
+  ],
+  [
+   "::1",
+   false
+  ],
+  [
+   "::",
+   false
+  ],
+  [
+   "fe80::1",
+   false
+  ],
+  [
+   "fc00::1",
+   false
+  ],
+  [
+   "fd12:3456::1",
+   false
+  ],
+  [
+   "ff02::1",
+   false
+  ],
+  [
+   "::ffff:10.0.0.1",
+   false
+  ],
+  [
+   "::ffff:127.0.0.1",
+   false
+  ],
+  [
+   "not an address",
+   false
+  ],
+  [
+   "",
+   false
+  ],
+  [
+   "0.255.255.255",
+   false
+  ],
+  [
+   "1.0.0.0",
+   true
+  ],
+  [
+   "9.255.255.255",
+   true
+  ],
+  [
+   "11.0.0.0",
+   true
+  ],
+  [
+   "100.63.255.255",
+   true
+  ],
+  [
+   "100.127.255.255",
+   false
+  ],
+  [
+   "100.128.0.0",
+   true
+  ],
+  [
+   "126.255.255.255",
+   true
+  ],
+  [
+   "128.0.0.0",
+   true
+  ],
+  [
+   "169.253.255.255",
+   true
+  ],
+  [
+   "169.255.0.0",
+   true
+  ],
+  [
+   "172.15.255.255",
+   true
+  ],
+  [
+   "172.32.0.0",
+   true
+  ],
+  [
+   "191.255.255.255",
+   true
+  ],
+  [
+   "192.0.0.1",
+   false
+  ],
+  [
+   "192.0.1.0",
+   true
+  ],
+  [
+   "192.0.2.5",
+   false
+  ],
+  [
+   "192.0.3.0",
+   true
+  ],
+  [
+   "192.167.255.255",
+   true
+  ],
+  [
+   "192.169.0.0",
+   true
+  ],
+  [
+   "198.17.255.255",
+   true
+  ],
+  [
+   "198.18.0.1",
+   false
+  ],
+  [
+   "198.19.255.255",
+   false
+  ],
+  [
+   "198.20.0.0",
+   true
+  ],
+  [
+   "198.51.100.7",
+   false
+  ],
+  [
+   "198.51.101.0",
+   true
+  ],
+  [
+   "203.0.113.9",
+   false
+  ],
+  [
+   "203.0.114.0",
+   true
+  ],
+  [
+   "223.255.255.255",
+   true
+  ],
+  [
+   "239.255.255.255",
+   false
+  ],
+  [
+   "240.0.0.0",
+   false
+  ],
+  [
+   "::2",
+   true
+  ],
+  [
+   "64:ff9b::808:808",
+   false
+  ],
+  [
+   "64:ff9b:1::1",
+   false
+  ],
+  [
+   "64:ff9b:2::1",
+   true
+  ],
+  [
+   "100::1",
+   false
+  ],
+  [
+   "100:0:0:1::1",
+   true
+  ],
+  [
+   "2001:db8::1",
+   false
+  ],
+  [
+   "2001:db9::1",
+   true
+  ],
+  [
+   "2002::1",
+   false
+  ],
+  [
+   "2002:808:808::1",
+   false
+  ],
+  [
+   "2003::1",
+   true
+  ],
+  [
+   "fbff::1",
+   true
+  ],
+  [
+   "fdff::1",
+   false
+  ],
+  [
+   "fe00::1",
+   true
+  ],
+  [
+   "fe7f::1",
+   true
+  ],
+  [
+   "febf::1",
+   false
+  ],
+  [
+   "fec0::1",
+   true
+  ],
+  [
+   "feff::1",
+   true
+  ],
+  [
+   "ff00::1",
+   false
+  ],
+  [
+   "2001:4860:4860::8888",
+   true
+  ],
+  [
+   "2a00:1450:4001::1",
+   true
+  ],
+  [
+   "::ffff:7f00:1",
+   false
+  ],
+  [
+   "::ffff:808:808",
+   true
+  ],
+  [
+   "::ffff:a00:1",
+   false
+  ],
+  [
+   "::FFFF:127.0.0.1",
+   false
+  ],
+  [
+   "::ffff:1.2.3",
+   false
+  ],
+  [
+   "0:0:0:0:0:ffff:127.0.0.1",
+   false
+  ],
+  [
+   "0:0:0:0:0:ffff:8.8.8.8",
+   true
+  ],
+  [
+   "::127.0.0.1",
+   true
+  ],
+  [
+   "::8.8.8.8",
+   true
+  ],
+  [
+   "1.2.3",
+   false
+  ],
+  [
+   "1.2.3.4.5",
+   false
+  ],
+  [
+   "01.2.3.4",
+   false
+  ],
+  [
+   "1.2.3.04",
+   false
+  ],
+  [
+   "256.1.1.1",
+   false
+  ],
+  [
+   "1.2.3.4 ",
+   false
+  ],
+  [
+   " 1.2.3.4",
+   false
+  ],
+  [
+   "0x7f.0.0.1",
+   false
+  ],
+  [
+   "2130706433",
+   false
+  ],
+  [
+   "localhost",
+   false
+  ],
+  [
+   "example.com",
+   false
+  ],
+  [
+   "[::1]",
+   false
+  ],
+  [
+   "::1%lo0",
+   false
+  ],
+  [
+   "fe80::1%en0",
+   false
+  ],
+  [
+   "1::2::3",
+   false
+  ],
+  [
+   ":::",
+   false
+  ],
+  [
+   "12345::1",
+   false
+  ],
+  [
+   "g::1",
+   false
+  ],
+  [
+   "1:2:3:4:5:6:7:8",
+   true
+  ],
+  [
+   "1:2:3:4:5:6:7:8:9",
+   false
+  ],
+  [
+   "1:2:3:4:5:6:7",
+   false
+  ]
+ ],
+ "pages": [
+  {
+   "html": "<title> A &lt;b&gt; </title><body><h2>One</h2><table><tr><td>a</td><td>b</td></tr></table><a href=\"//other.example/x\">go</a> <a href=\"#top\">top</a> <a href=\"mailto:a@b.c\">mail</a><noscript>no</noscript>&#x391;&#946;&unknown;</body>",
+   "base": "https://site.example/dir/page",
+   "title": "A <b>",
+   "text": "## One\n\na | b |\n\n[go](https://other.example/x) top mail Αβ&unknown;"
+  },
+  {
+   "html": "",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": ""
+  },
+  {
+   "html": "plain text, no tags",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "plain text, no tags"
+  },
+  {
+   "html": "<p>one</p><p>two</p>",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "one\n\ntwo"
+  },
+  {
+   "html": "<TITLE\nclass=x>Up\n per  case</TITLE><H1 id=a>Head</H1><P>text</P>",
+   "base": "https://site.example/dir/page",
+   "title": "Up per case",
+   "text": "# Head\n\ntext"
+  },
+  {
+   "html": "<title>first</title><title>second</title>x",
+   "base": "https://site.example/dir/page",
+   "title": "first",
+   "text": "x"
+  },
+  {
+   "html": "<title>long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long </title>",
+   "base": "https://site.example/dir/page",
+   "title": "long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long long ",
+   "text": ""
+  },
+  {
+   "html": "<title>never closed <p>a</p>",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "never closed\na"
+  },
+  {
+   "html": "<titles>no</titles><title>yes</title>",
+   "base": "https://site.example/dir/page",
+   "title": "yes",
+   "text": "no"
+  },
+  {
+   "html": "<!-- a <b>comment</b> --><p>shown</p><!-- unclosed <p>lost</p>",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "shown\n<!-- unclosed\nlost"
+  },
+  {
+   "html": "<script>var a = '<p>no</p>';</script><p>yes</p><SCRIPT type=x>no</Script >after",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "yes\nafter"
+  },
+  {
+   "html": "<style>p{}</style><svg><text>no</text></svg><template>no</template><iframe src=x>no</iframe><object>no</object><select><option>no</option></select><canvas>no</canvas>yes",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "yes"
+  },
+  {
+   "html": "<script>never closed <p>still here</p>",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "never closed\nstill here"
+  },
+  {
+   "html": "<scripts>kept</scripts> <header>kept too</header> <heading>and this</heading>",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "kept\nkept too\nand this"
+  },
+  {
+   "html": "<head><title>T</title><meta charset=utf-8></head><body>B</body>",
+   "base": "https://site.example/dir/page",
+   "title": "T",
+   "text": "B"
+  },
+  {
+   "html": "<script>a</script >b<script>c</style>d</script>e",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "b e"
+  },
+  {
+   "html": "<style>a</STYLE\n>b",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "b"
+  },
+  {
+   "html": "<noscript>a<noscript>b</noscript>c</noscript>d",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "c d"
+  },
+  {
+   "html": "<svg>a</svg\t\n>b<svg>c</svgx>d</svg>e",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "b e"
+  },
+  {
+   "html": "<a href=\"/abs\">abs</a> <a href=\"rel\">rel</a> <a href=\"../up\">up</a> <a href=\"?x=2\">query</a> <a href=\"https://other.example/a b\">space</a>",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "[abs](https://site.example/abs) [rel](https://site.example/dir/rel) [up](https://site.example/up) [query](https://site.example/dir/page?x=2) [space](https://other.example/a%20b)"
+  },
+  {
+   "html": "<a href='single'>s</a> <a href=bare>b</a> <a href = \"spaced\" class=x>sp</a> <a class=x href=\"later\">l</a> <a data-href=\"no\">data</a> <a nohref>none</a>",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "[s](https://site.example/dir/single) [b](https://site.example/dir/bare) [sp](https://site.example/dir/spaced) [l](https://site.example/dir/later) [data](https://site.example/dir/no) none"
+  },
+  {
+   "html": "<a href=\"javascript:alert(1)\">js</a> <a href=\"JAVASCRIPT:x\">JS</a> <a href=\"tel:123\">tel</a> <a href=\"data:text/plain,x\">data</a> <a href=\"ftp://files.example/x\">ftp</a> <a href=\"\">empty</a> <a href=\"  /trim  \">trim</a>",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "js JS tel data ftp empty [trim](https://site.example/trim)"
+  },
+  {
+   "html": "<a href=\"/a\"></a><a href=\"/b\"> </a><a href=\"/c\"><img src=x></a><a href=\"/d\"><b>bold</b> text</a>",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "[bold text](https://site.example/d)"
+  },
+  {
+   "html": "<a href=\"/x?a=1&amp;b=2\">amp</a> <a href=\"/y?a=1&b=2\">raw</a> <a href=\"http://[bad\">bad</a> <a href=\"//\">no host</a> <a href=\"https://\">none</a>",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "[amp](https://site.example/x?a=1&b=2) [raw](https://site.example/y?a=1&b=2) bad no host none"
+  },
+  {
+   "html": "<a href=\"/one\">one <a href=\"/two\">two</a> three</a>",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "[one two](https://site.example/one) three"
+  },
+  {
+   "html": "<A HREF=\"/UP\">UP</A> <a href=\"/open\">never closed",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "[UP](https://site.example/UP) never closed"
+  },
+  {
+   "html": "<a href=\"/Αθήνα?q=ελληνικά\">Αθήνα</a> <a href=\"/a%20b\">pct</a> <a href=\"/a/./b/../c\">dots</a>",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "[Αθήνα](https://site.example/%CE%91%CE%B8%CE%AE%CE%BD%CE%B1?q=%CE%B5%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CE%AC) [pct](https://site.example/a%20b) [dots](https://site.example/a/c)"
+  },
+  {
+   "html": "<a\nhref=\"/nl\"\n>new\nline</a> <ahref=\"/no\">no</a> <abbr href=\"/no\">abbr</abbr> <a xhref=\"/no\">x</a> <a x-href=\"/hy\">hy</a>",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "[new line](https://site.example/nl) no abbr x [hy](https://site.example/hy)"
+  },
+  {
+   "html": "a<br>b<br/>c<BR clear=all>d<brx>e",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "a\nb\nc\nd e"
+  },
+  {
+   "html": "<h1>1</h1><h2>2</h2><h3>3</h3><h4>4</h4><h5>5</h5><h6>6</h6><h7>7</h7><hr><hgroup>g</hgroup>",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "# 1\n\n## 2\n\n### 3\n\n#### 4\n\n##### 5\n\n###### 6\n7\ng"
+  },
+  {
+   "html": "<ul><li>a</li><li class=x>b<ul><li>c</li></ul></li></ul><ol><li>d</ol><link rel=x><listing>l</listing>",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "- a\n- b\n\n- c\n\n- d\nl"
+  },
+  {
+   "html": "<table><tr><th>h1</th><th>h2</th></tr><tr><td>a</td><td>b</td></tr></table><tdx>x</tdx></td >y</TH>z",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "h1 | h2 |\n\na | b |\n\nx | y | z"
+  },
+  {
+   "html": "<div>a</div><section>b</section><article>c</article><header>d</header><footer>e</footer><main>f</main><aside>g</aside><nav>h</nav><blockquote>i</blockquote><pre>j\n  k</pre><figure>l<figcaption>m</figcaption></figure><form>n</form><dl><dt>o</dt><dd>p</dd></dl>",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "a\n\nb\n\nc\n\nd\n\ne\n\nf\n\ng\n\nh\n\ni\n\nj\nk\n\nl\nm\n\nn\n\no\n\np"
+  },
+  {
+   "html": "<span>a</span><b>b</b><i>c</i><em>d</em>e<p>f<span>g</span>h</p>",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "a b c d e\nf g h"
+  },
+  {
+   "html": "a\n\n\n\n\nb\n \n \nc\t\td   e\r\nf\fg\u000bh",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "a\n\nb\n\nc d e\nf g h"
+  },
+  {
+   "html": " \n lead and trail \n ",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "lead and trail"
+  },
+  {
+   "html": "a b c　d﻿e",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "a b c　d﻿e"
+  },
+  {
+   "html": "&amp;&lt;&gt;&quot;&apos;&nbsp;|&ndash;&mdash;&hellip;&laquo;&raquo;&lsquo;&rsquo;&ldquo;&rdquo;&copy;&reg;&trade;&euro;&pound;&deg;&middot;&bull;&times;&rarr;&larr;",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "&<>\"' |–—…«»‘’“”©®™€£°·•×→←"
+  },
+  {
+   "html": "&AMP; &Lt; &NBSP;x &Eacute; &eacute; &alpha; &amp &amp;amp; &#38;lt; &; &#; &#x; &a1; &1a;",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "& < x &Eacute; &eacute; &alpha; &amp &amp; &lt; &; &#; &#x; &a1; &1a;"
+  },
+  {
+   "html": "&#65;&#x41;&#X41;&#0;&#x0;&#1114111;&#1114112;&#x10FFFF;&#x110000;&#99999999999999999999;&#xFFFFFFFFFFFFFFFFFFFF;&#128512;&#x1F600;&#12a;&#x1g;",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "AAA&#0;&#x0;􏿿&#1114112;􏿿&#x110000;&#99999999999999999999;&#xFFFFFFFFFFFFFFFFFFFF;😀😀&#12a;&#x1g;"
+  },
+  {
+   "html": "<p>&lt;script&gt;alert(1)&lt;/script&gt;</p>",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "<script>alert(1)</script>"
+  },
+  {
+   "html": "<p title=\"a > b\">attr</p>",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "b\">attr"
+  },
+  {
+   "html": "a < b and c > d",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "a d"
+  },
+  {
+   "html": "<<p>>x<</p>>",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "x"
+  },
+  {
+   "html": "<p>unclosed tag <b",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "unclosed tag <b"
+  },
+  {
+   "html": "x<>y< >z",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "x y z"
+  },
+  {
+   "html": "<p>Ελληνικά <b>έντονα</b></p><h2>Τίτλος</h2><li>στοιχείο</li>",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "Ελληνικά έντονα\n\n## Τίτλος\n\n- στοιχείο"
+  },
+  {
+   "html": "<p>😀 emoji &#128512;</p>",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "😀 emoji 😀"
+  },
+  {
+   "html": "ſcript <ſcript>long s</ſcript> K <a href=\"/k\">K</a>",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "ſcript long s K [K](https://site.example/k)"
+  },
+  {
+   "html": "<title>a<b>b</b>c &amp; d</title>",
+   "base": "https://site.example/dir/page",
+   "title": "a b c & d",
+   "text": ""
+  },
+  {
+   "html": "<title></title>t",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "t"
+  },
+  {
+   "html": "<body><title>in body</title>after</body>",
+   "base": "https://site.example/dir/page",
+   "title": "in body",
+   "text": "after"
+  },
+  {
+   "html": "<svg><title>svg title</title></svg><title>real</title>",
+   "base": "https://site.example/dir/page",
+   "title": "svg title",
+   "text": ""
+  },
+  {
+   "html": "<td>a</td><td>b</td>\n<td>c</td>",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "a | b |\nc |"
+  },
+  {
+   "html": "<p>a</p>\n\n<p>b</p>\n\n\n<p>c</p>",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "a\n\nb\n\nc"
+  },
+  {
+   "html": "<li>a\n<li>b\n<li>c",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "- a\n\n- b\n\n- c"
+  },
+  {
+   "html": "<h1>\n  Spread\n  out\n</h1>",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "#\nSpread\nout"
+  },
+  {
+   "html": "<h2></h2><h3> </h3>x",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "##\n\n###\nx"
+  },
+  {
+   "html": "<pre>  keep?\n    indent</pre>",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "keep?\nindent"
+  },
+  {
+   "html": "<a href='/q\"uote'>q</a> <a href=\"/a'p\">p</a> <a href=/bare>more</a>text</a>",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "[q](https://site.example/q%22uote) [p](https://site.example/a'p) [more](https://site.example/bare)text"
+  },
+  {
+   "html": "<a href=\"/x\">a</a\n> <a href=\"/y\">b</a >",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "[a](https://site.example/x) [b](https://site.example/y)"
+  },
+  {
+   "html": "<a href=\"//other.example\">o</a> <a href=\"http:/one\">one</a> <a href=\"HTTPS://UP.example/A\">up</a> <a href=\"http://user:pw@h.example/\">cred</a>",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "[o](https://other.example/) [one](http://one/) [up](https://up.example/A) [cred](http://user:pw@h.example/)"
+  },
+  {
+   "html": "<a href=\"/x\">[brackets]</a> <a href=\"/y)\">paren</a>",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "[[brackets]](https://site.example/x) [paren](https://site.example/y))"
+  },
+  {
+   "html": "<p>one<br>two</p><p>three</p>",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "one\ntwo\n\nthree"
+  },
+  {
+   "html": "<dl><dt>t</dt><dd>d</dd></dl><hr/><h1>H</h1>",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "t\n\nd\n\n# H"
+  },
+  {
+   "html": "text <a href=\"http://xn--mxahbxey0c.example/\">puny</a> <a href=\"http://παράδειγμα.example/δ\">idn</a> <a href=\"http://EXAMPLE.com:80/\">port</a> <a href=\"https://example.com:443/x\">tls</a> <a href=\"http://example.com:8080\">p</a>",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "text [puny](http://xn--mxahbxey0c.example/) [idn](http://xn--hxajbheg2az3al.example/%CE%B4) [port](http://example.com/) [tls](https://example.com/x) [p](http://example.com:8080/)"
+  },
+  {
+   "html": "<a href=\"http://0x7f.1/\">hex</a> <a href=\"http://2130706433/\">int</a> <a href=\"http://[::1]:8080/x\">v6</a> <a href=\"http://1.2.3.4.5/\">five</a> <a href=\"http://a..b/\">dots</a> <a href=\"http://exa mple.com/\">sp</a>",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "[hex](http://127.0.0.1/) [int](http://127.0.0.1/) [v6](http://[::1]:8080/x) five [dots](http://a..b/) sp"
+  },
+  {
+   "html": "<a href=\"\\\\back\\slash\">bs</a> <a href=\"/a\tb\nc\">ws</a> <a href=\"/h#frag\">frag</a> <a href=\"/p?q=a b#f g\">q</a> <a href=\"/%zz%41\">pct</a> <a href=\"/a|b{c}^`\">odd</a> <a href=\"/a\"b\">q</a>",
+   "base": "https://site.example/dir/page",
+   "title": "",
+   "text": "[bs](https://back/slash) [ws](https://site.example/abc) [frag](https://site.example/h#frag) [q](https://site.example/p?q=a%20b#f%20g) [pct](https://site.example/%zz%41) [odd](https://site.example/a|b%7Bc%7D%5E%60) [q](https://site.example/a)"
+  },
+  {
+   "html": "<title> A &lt;b&gt; </title><body><h2>One</h2><table><tr><td>a</td><td>b</td></tr></table><a href=\"//other.example/x\">go</a> <a href=\"#top\">top</a> <a href=\"mailto:a@b.c\">mail</a><noscript>no</noscript>&#x391;&#946;&unknown;</body>",
+   "base": "http://site.example",
+   "title": "A <b>",
+   "text": "## One\n\na | b |\n\n[go](http://other.example/x) top mail Αβ&unknown;"
+  },
+  {
+   "html": "<a href=\"/abs\">abs</a> <a href=\"rel\">rel</a> <a href=\"../up\">up</a> <a href=\"?x=2\">query</a> <a href=\"https://other.example/a b\">space</a>",
+   "base": "http://site.example",
+   "title": "",
+   "text": "[abs](http://site.example/abs) [rel](http://site.example/rel) [up](http://site.example/up) [query](http://site.example/?x=2) [space](https://other.example/a%20b)"
+  },
+  {
+   "html": "<a href='single'>s</a> <a href=bare>b</a> <a href = \"spaced\" class=x>sp</a> <a class=x href=\"later\">l</a> <a data-href=\"no\">data</a> <a nohref>none</a>",
+   "base": "http://site.example",
+   "title": "",
+   "text": "[s](http://site.example/single) [b](http://site.example/bare) [sp](http://site.example/spaced) [l](http://site.example/later) [data](http://site.example/no) none"
+  },
+  {
+   "html": "<a href=\"javascript:alert(1)\">js</a> <a href=\"JAVASCRIPT:x\">JS</a> <a href=\"tel:123\">tel</a> <a href=\"data:text/plain,x\">data</a> <a href=\"ftp://files.example/x\">ftp</a> <a href=\"\">empty</a> <a href=\"  /trim  \">trim</a>",
+   "base": "http://site.example",
+   "title": "",
+   "text": "js JS tel data ftp empty [trim](http://site.example/trim)"
+  },
+  {
+   "html": "<a href=\"/a\"></a><a href=\"/b\"> </a><a href=\"/c\"><img src=x></a><a href=\"/d\"><b>bold</b> text</a>",
+   "base": "http://site.example",
+   "title": "",
+   "text": "[bold text](http://site.example/d)"
+  },
+  {
+   "html": "<a href=\"/x?a=1&amp;b=2\">amp</a> <a href=\"/y?a=1&b=2\">raw</a> <a href=\"http://[bad\">bad</a> <a href=\"//\">no host</a> <a href=\"https://\">none</a>",
+   "base": "http://site.example",
+   "title": "",
+   "text": "[amp](http://site.example/x?a=1&b=2) [raw](http://site.example/y?a=1&b=2) bad no host none"
+  },
+  {
+   "html": "<a href=\"/one\">one <a href=\"/two\">two</a> three</a>",
+   "base": "http://site.example",
+   "title": "",
+   "text": "[one two](http://site.example/one) three"
+  },
+  {
+   "html": "<A HREF=\"/UP\">UP</A> <a href=\"/open\">never closed",
+   "base": "http://site.example",
+   "title": "",
+   "text": "[UP](http://site.example/UP) never closed"
+  },
+  {
+   "html": "<a href=\"/Αθήνα?q=ελληνικά\">Αθήνα</a> <a href=\"/a%20b\">pct</a> <a href=\"/a/./b/../c\">dots</a>",
+   "base": "http://site.example",
+   "title": "",
+   "text": "[Αθήνα](http://site.example/%CE%91%CE%B8%CE%AE%CE%BD%CE%B1?q=%CE%B5%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CE%AC) [pct](http://site.example/a%20b) [dots](http://site.example/a/c)"
+  },
+  {
+   "html": "<a\nhref=\"/nl\"\n>new\nline</a> <ahref=\"/no\">no</a> <abbr href=\"/no\">abbr</abbr> <a xhref=\"/no\">x</a> <a x-href=\"/hy\">hy</a>",
+   "base": "http://site.example",
+   "title": "",
+   "text": "[new line](http://site.example/nl) no abbr x [hy](http://site.example/hy)"
+  },
+  {
+   "html": "ſcript <ſcript>long s</ſcript> K <a href=\"/k\">K</a>",
+   "base": "http://site.example",
+   "title": "",
+   "text": "ſcript long s K [K](http://site.example/k)"
+  },
+  {
+   "html": "<a href='/q\"uote'>q</a> <a href=\"/a'p\">p</a> <a href=/bare>more</a>text</a>",
+   "base": "http://site.example",
+   "title": "",
+   "text": "[q](http://site.example/q%22uote) [p](http://site.example/a'p) [more](http://site.example/bare)text"
+  },
+  {
+   "html": "<a href=\"/x\">a</a\n> <a href=\"/y\">b</a >",
+   "base": "http://site.example",
+   "title": "",
+   "text": "[a](http://site.example/x) [b](http://site.example/y)"
+  },
+  {
+   "html": "<a href=\"//other.example\">o</a> <a href=\"http:/one\">one</a> <a href=\"HTTPS://UP.example/A\">up</a> <a href=\"http://user:pw@h.example/\">cred</a>",
+   "base": "http://site.example",
+   "title": "",
+   "text": "[o](http://other.example/) [one](http://site.example/one) [up](https://up.example/A) [cred](http://user:pw@h.example/)"
+  },
+  {
+   "html": "<a href=\"/x\">[brackets]</a> <a href=\"/y)\">paren</a>",
+   "base": "http://site.example",
+   "title": "",
+   "text": "[[brackets]](http://site.example/x) [paren](http://site.example/y))"
+  },
+  {
+   "html": "text <a href=\"http://xn--mxahbxey0c.example/\">puny</a> <a href=\"http://παράδειγμα.example/δ\">idn</a> <a href=\"http://EXAMPLE.com:80/\">port</a> <a href=\"https://example.com:443/x\">tls</a> <a href=\"http://example.com:8080\">p</a>",
+   "base": "http://site.example",
+   "title": "",
+   "text": "text [puny](http://xn--mxahbxey0c.example/) [idn](http://xn--hxajbheg2az3al.example/%CE%B4) [port](http://example.com/) [tls](https://example.com/x) [p](http://example.com:8080/)"
+  },
+  {
+   "html": "<a href=\"http://0x7f.1/\">hex</a> <a href=\"http://2130706433/\">int</a> <a href=\"http://[::1]:8080/x\">v6</a> <a href=\"http://1.2.3.4.5/\">five</a> <a href=\"http://a..b/\">dots</a> <a href=\"http://exa mple.com/\">sp</a>",
+   "base": "http://site.example",
+   "title": "",
+   "text": "[hex](http://127.0.0.1/) [int](http://127.0.0.1/) [v6](http://[::1]:8080/x) five [dots](http://a..b/) sp"
+  },
+  {
+   "html": "<a href=\"\\\\back\\slash\">bs</a> <a href=\"/a\tb\nc\">ws</a> <a href=\"/h#frag\">frag</a> <a href=\"/p?q=a b#f g\">q</a> <a href=\"/%zz%41\">pct</a> <a href=\"/a|b{c}^`\">odd</a> <a href=\"/a\"b\">q</a>",
+   "base": "http://site.example",
+   "title": "",
+   "text": "[bs](http://back/slash) [ws](http://site.example/abc) [frag](http://site.example/h#frag) [q](http://site.example/p?q=a%20b#f%20g) [pct](http://site.example/%zz%41) [odd](http://site.example/a|b%7Bc%7D%5E%60) [q](http://site.example/a)"
+  },
+  {
+   "html": "<title> A &lt;b&gt; </title><body><h2>One</h2><table><tr><td>a</td><td>b</td></tr></table><a href=\"//other.example/x\">go</a> <a href=\"#top\">top</a> <a href=\"mailto:a@b.c\">mail</a><noscript>no</noscript>&#x391;&#946;&unknown;</body>",
+   "base": "https://site.example/a/b/?x#y",
+   "title": "A <b>",
+   "text": "## One\n\na | b |\n\n[go](https://other.example/x) top mail Αβ&unknown;"
+  },
+  {
+   "html": "<a href=\"/abs\">abs</a> <a href=\"rel\">rel</a> <a href=\"../up\">up</a> <a href=\"?x=2\">query</a> <a href=\"https://other.example/a b\">space</a>",
+   "base": "https://site.example/a/b/?x#y",
+   "title": "",
+   "text": "[abs](https://site.example/abs) [rel](https://site.example/a/b/rel) [up](https://site.example/a/up) [query](https://site.example/a/b/?x=2) [space](https://other.example/a%20b)"
+  },
+  {
+   "html": "<a href='single'>s</a> <a href=bare>b</a> <a href = \"spaced\" class=x>sp</a> <a class=x href=\"later\">l</a> <a data-href=\"no\">data</a> <a nohref>none</a>",
+   "base": "https://site.example/a/b/?x#y",
+   "title": "",
+   "text": "[s](https://site.example/a/b/single) [b](https://site.example/a/b/bare) [sp](https://site.example/a/b/spaced) [l](https://site.example/a/b/later) [data](https://site.example/a/b/no) none"
+  },
+  {
+   "html": "<a href=\"javascript:alert(1)\">js</a> <a href=\"JAVASCRIPT:x\">JS</a> <a href=\"tel:123\">tel</a> <a href=\"data:text/plain,x\">data</a> <a href=\"ftp://files.example/x\">ftp</a> <a href=\"\">empty</a> <a href=\"  /trim  \">trim</a>",
+   "base": "https://site.example/a/b/?x#y",
+   "title": "",
+   "text": "js JS tel data ftp empty [trim](https://site.example/trim)"
+  },
+  {
+   "html": "<a href=\"/a\"></a><a href=\"/b\"> </a><a href=\"/c\"><img src=x></a><a href=\"/d\"><b>bold</b> text</a>",
+   "base": "https://site.example/a/b/?x#y",
+   "title": "",
+   "text": "[bold text](https://site.example/d)"
+  },
+  {
+   "html": "<a href=\"/x?a=1&amp;b=2\">amp</a> <a href=\"/y?a=1&b=2\">raw</a> <a href=\"http://[bad\">bad</a> <a href=\"//\">no host</a> <a href=\"https://\">none</a>",
+   "base": "https://site.example/a/b/?x#y",
+   "title": "",
+   "text": "[amp](https://site.example/x?a=1&b=2) [raw](https://site.example/y?a=1&b=2) bad no host none"
+  },
+  {
+   "html": "<a href=\"/one\">one <a href=\"/two\">two</a> three</a>",
+   "base": "https://site.example/a/b/?x#y",
+   "title": "",
+   "text": "[one two](https://site.example/one) three"
+  },
+  {
+   "html": "<A HREF=\"/UP\">UP</A> <a href=\"/open\">never closed",
+   "base": "https://site.example/a/b/?x#y",
+   "title": "",
+   "text": "[UP](https://site.example/UP) never closed"
+  },
+  {
+   "html": "<a href=\"/Αθήνα?q=ελληνικά\">Αθήνα</a> <a href=\"/a%20b\">pct</a> <a href=\"/a/./b/../c\">dots</a>",
+   "base": "https://site.example/a/b/?x#y",
+   "title": "",
+   "text": "[Αθήνα](https://site.example/%CE%91%CE%B8%CE%AE%CE%BD%CE%B1?q=%CE%B5%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CE%AC) [pct](https://site.example/a%20b) [dots](https://site.example/a/c)"
+  },
+  {
+   "html": "<a\nhref=\"/nl\"\n>new\nline</a> <ahref=\"/no\">no</a> <abbr href=\"/no\">abbr</abbr> <a xhref=\"/no\">x</a> <a x-href=\"/hy\">hy</a>",
+   "base": "https://site.example/a/b/?x#y",
+   "title": "",
+   "text": "[new line](https://site.example/nl) no abbr x [hy](https://site.example/hy)"
+  },
+  {
+   "html": "ſcript <ſcript>long s</ſcript> K <a href=\"/k\">K</a>",
+   "base": "https://site.example/a/b/?x#y",
+   "title": "",
+   "text": "ſcript long s K [K](https://site.example/k)"
+  },
+  {
+   "html": "<a href='/q\"uote'>q</a> <a href=\"/a'p\">p</a> <a href=/bare>more</a>text</a>",
+   "base": "https://site.example/a/b/?x#y",
+   "title": "",
+   "text": "[q](https://site.example/q%22uote) [p](https://site.example/a'p) [more](https://site.example/bare)text"
+  },
+  {
+   "html": "<a href=\"/x\">a</a\n> <a href=\"/y\">b</a >",
+   "base": "https://site.example/a/b/?x#y",
+   "title": "",
+   "text": "[a](https://site.example/x) [b](https://site.example/y)"
+  },
+  {
+   "html": "<a href=\"//other.example\">o</a> <a href=\"http:/one\">one</a> <a href=\"HTTPS://UP.example/A\">up</a> <a href=\"http://user:pw@h.example/\">cred</a>",
+   "base": "https://site.example/a/b/?x#y",
+   "title": "",
+   "text": "[o](https://other.example/) [one](http://one/) [up](https://up.example/A) [cred](http://user:pw@h.example/)"
+  },
+  {
+   "html": "<a href=\"/x\">[brackets]</a> <a href=\"/y)\">paren</a>",
+   "base": "https://site.example/a/b/?x#y",
+   "title": "",
+   "text": "[[brackets]](https://site.example/x) [paren](https://site.example/y))"
+  },
+  {
+   "html": "text <a href=\"http://xn--mxahbxey0c.example/\">puny</a> <a href=\"http://παράδειγμα.example/δ\">idn</a> <a href=\"http://EXAMPLE.com:80/\">port</a> <a href=\"https://example.com:443/x\">tls</a> <a href=\"http://example.com:8080\">p</a>",
+   "base": "https://site.example/a/b/?x#y",
+   "title": "",
+   "text": "text [puny](http://xn--mxahbxey0c.example/) [idn](http://xn--hxajbheg2az3al.example/%CE%B4) [port](http://example.com/) [tls](https://example.com/x) [p](http://example.com:8080/)"
+  },
+  {
+   "html": "<a href=\"http://0x7f.1/\">hex</a> <a href=\"http://2130706433/\">int</a> <a href=\"http://[::1]:8080/x\">v6</a> <a href=\"http://1.2.3.4.5/\">five</a> <a href=\"http://a..b/\">dots</a> <a href=\"http://exa mple.com/\">sp</a>",
+   "base": "https://site.example/a/b/?x#y",
+   "title": "",
+   "text": "[hex](http://127.0.0.1/) [int](http://127.0.0.1/) [v6](http://[::1]:8080/x) five [dots](http://a..b/) sp"
+  },
+  {
+   "html": "<a href=\"\\\\back\\slash\">bs</a> <a href=\"/a\tb\nc\">ws</a> <a href=\"/h#frag\">frag</a> <a href=\"/p?q=a b#f g\">q</a> <a href=\"/%zz%41\">pct</a> <a href=\"/a|b{c}^`\">odd</a> <a href=\"/a\"b\">q</a>",
+   "base": "https://site.example/a/b/?x#y",
+   "title": "",
+   "text": "[bs](https://back/slash) [ws](https://site.example/abc) [frag](https://site.example/h#frag) [q](https://site.example/p?q=a%20b#f%20g) [pct](https://site.example/%zz%41) [odd](https://site.example/a|b%7Bc%7D%5E%60) [q](https://site.example/a)"
+  },
+  {
+   "html": "<title> A &lt;b&gt; </title><body><h2>One</h2><table><tr><td>a</td><td>b</td></tr></table><a href=\"//other.example/x\">go</a> <a href=\"#top\">top</a> <a href=\"mailto:a@b.c\">mail</a><noscript>no</noscript>&#x391;&#946;&unknown;</body>",
+   "base": "http://127.0.0.1:8080/x/y.html",
+   "title": "A <b>",
+   "text": "## One\n\na | b |\n\n[go](http://other.example/x) top mail Αβ&unknown;"
+  },
+  {
+   "html": "<a href=\"/abs\">abs</a> <a href=\"rel\">rel</a> <a href=\"../up\">up</a> <a href=\"?x=2\">query</a> <a href=\"https://other.example/a b\">space</a>",
+   "base": "http://127.0.0.1:8080/x/y.html",
+   "title": "",
+   "text": "[abs](http://127.0.0.1:8080/abs) [rel](http://127.0.0.1:8080/x/rel) [up](http://127.0.0.1:8080/up) [query](http://127.0.0.1:8080/x/y.html?x=2) [space](https://other.example/a%20b)"
+  },
+  {
+   "html": "<a href='single'>s</a> <a href=bare>b</a> <a href = \"spaced\" class=x>sp</a> <a class=x href=\"later\">l</a> <a data-href=\"no\">data</a> <a nohref>none</a>",
+   "base": "http://127.0.0.1:8080/x/y.html",
+   "title": "",
+   "text": "[s](http://127.0.0.1:8080/x/single) [b](http://127.0.0.1:8080/x/bare) [sp](http://127.0.0.1:8080/x/spaced) [l](http://127.0.0.1:8080/x/later) [data](http://127.0.0.1:8080/x/no) none"
+  },
+  {
+   "html": "<a href=\"javascript:alert(1)\">js</a> <a href=\"JAVASCRIPT:x\">JS</a> <a href=\"tel:123\">tel</a> <a href=\"data:text/plain,x\">data</a> <a href=\"ftp://files.example/x\">ftp</a> <a href=\"\">empty</a> <a href=\"  /trim  \">trim</a>",
+   "base": "http://127.0.0.1:8080/x/y.html",
+   "title": "",
+   "text": "js JS tel data ftp empty [trim](http://127.0.0.1:8080/trim)"
+  },
+  {
+   "html": "<a href=\"/a\"></a><a href=\"/b\"> </a><a href=\"/c\"><img src=x></a><a href=\"/d\"><b>bold</b> text</a>",
+   "base": "http://127.0.0.1:8080/x/y.html",
+   "title": "",
+   "text": "[bold text](http://127.0.0.1:8080/d)"
+  },
+  {
+   "html": "<a href=\"/x?a=1&amp;b=2\">amp</a> <a href=\"/y?a=1&b=2\">raw</a> <a href=\"http://[bad\">bad</a> <a href=\"//\">no host</a> <a href=\"https://\">none</a>",
+   "base": "http://127.0.0.1:8080/x/y.html",
+   "title": "",
+   "text": "[amp](http://127.0.0.1:8080/x?a=1&b=2) [raw](http://127.0.0.1:8080/y?a=1&b=2) bad no host none"
+  },
+  {
+   "html": "<a href=\"/one\">one <a href=\"/two\">two</a> three</a>",
+   "base": "http://127.0.0.1:8080/x/y.html",
+   "title": "",
+   "text": "[one two](http://127.0.0.1:8080/one) three"
+  },
+  {
+   "html": "<A HREF=\"/UP\">UP</A> <a href=\"/open\">never closed",
+   "base": "http://127.0.0.1:8080/x/y.html",
+   "title": "",
+   "text": "[UP](http://127.0.0.1:8080/UP) never closed"
+  },
+  {
+   "html": "<a href=\"/Αθήνα?q=ελληνικά\">Αθήνα</a> <a href=\"/a%20b\">pct</a> <a href=\"/a/./b/../c\">dots</a>",
+   "base": "http://127.0.0.1:8080/x/y.html",
+   "title": "",
+   "text": "[Αθήνα](http://127.0.0.1:8080/%CE%91%CE%B8%CE%AE%CE%BD%CE%B1?q=%CE%B5%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CE%AC) [pct](http://127.0.0.1:8080/a%20b) [dots](http://127.0.0.1:8080/a/c)"
+  },
+  {
+   "html": "<a\nhref=\"/nl\"\n>new\nline</a> <ahref=\"/no\">no</a> <abbr href=\"/no\">abbr</abbr> <a xhref=\"/no\">x</a> <a x-href=\"/hy\">hy</a>",
+   "base": "http://127.0.0.1:8080/x/y.html",
+   "title": "",
+   "text": "[new line](http://127.0.0.1:8080/nl) no abbr x [hy](http://127.0.0.1:8080/hy)"
+  },
+  {
+   "html": "ſcript <ſcript>long s</ſcript> K <a href=\"/k\">K</a>",
+   "base": "http://127.0.0.1:8080/x/y.html",
+   "title": "",
+   "text": "ſcript long s K [K](http://127.0.0.1:8080/k)"
+  },
+  {
+   "html": "<a href='/q\"uote'>q</a> <a href=\"/a'p\">p</a> <a href=/bare>more</a>text</a>",
+   "base": "http://127.0.0.1:8080/x/y.html",
+   "title": "",
+   "text": "[q](http://127.0.0.1:8080/q%22uote) [p](http://127.0.0.1:8080/a'p) [more](http://127.0.0.1:8080/bare)text"
+  },
+  {
+   "html": "<a href=\"/x\">a</a\n> <a href=\"/y\">b</a >",
+   "base": "http://127.0.0.1:8080/x/y.html",
+   "title": "",
+   "text": "[a](http://127.0.0.1:8080/x) [b](http://127.0.0.1:8080/y)"
+  },
+  {
+   "html": "<a href=\"//other.example\">o</a> <a href=\"http:/one\">one</a> <a href=\"HTTPS://UP.example/A\">up</a> <a href=\"http://user:pw@h.example/\">cred</a>",
+   "base": "http://127.0.0.1:8080/x/y.html",
+   "title": "",
+   "text": "[o](http://other.example/) [one](http://127.0.0.1:8080/one) [up](https://up.example/A) [cred](http://user:pw@h.example/)"
+  },
+  {
+   "html": "<a href=\"/x\">[brackets]</a> <a href=\"/y)\">paren</a>",
+   "base": "http://127.0.0.1:8080/x/y.html",
+   "title": "",
+   "text": "[[brackets]](http://127.0.0.1:8080/x) [paren](http://127.0.0.1:8080/y))"
+  },
+  {
+   "html": "text <a href=\"http://xn--mxahbxey0c.example/\">puny</a> <a href=\"http://παράδειγμα.example/δ\">idn</a> <a href=\"http://EXAMPLE.com:80/\">port</a> <a href=\"https://example.com:443/x\">tls</a> <a href=\"http://example.com:8080\">p</a>",
+   "base": "http://127.0.0.1:8080/x/y.html",
+   "title": "",
+   "text": "text [puny](http://xn--mxahbxey0c.example/) [idn](http://xn--hxajbheg2az3al.example/%CE%B4) [port](http://example.com/) [tls](https://example.com/x) [p](http://example.com:8080/)"
+  },
+  {
+   "html": "<a href=\"http://0x7f.1/\">hex</a> <a href=\"http://2130706433/\">int</a> <a href=\"http://[::1]:8080/x\">v6</a> <a href=\"http://1.2.3.4.5/\">five</a> <a href=\"http://a..b/\">dots</a> <a href=\"http://exa mple.com/\">sp</a>",
+   "base": "http://127.0.0.1:8080/x/y.html",
+   "title": "",
+   "text": "[hex](http://127.0.0.1/) [int](http://127.0.0.1/) [v6](http://[::1]:8080/x) five [dots](http://a..b/) sp"
+  },
+  {
+   "html": "<a href=\"\\\\back\\slash\">bs</a> <a href=\"/a\tb\nc\">ws</a> <a href=\"/h#frag\">frag</a> <a href=\"/p?q=a b#f g\">q</a> <a href=\"/%zz%41\">pct</a> <a href=\"/a|b{c}^`\">odd</a> <a href=\"/a\"b\">q</a>",
+   "base": "http://127.0.0.1:8080/x/y.html",
+   "title": "",
+   "text": "[bs](http://back/slash) [ws](http://127.0.0.1:8080/abc) [frag](http://127.0.0.1:8080/h#frag) [q](http://127.0.0.1:8080/p?q=a%20b#f%20g) [pct](http://127.0.0.1:8080/%zz%41) [odd](http://127.0.0.1:8080/a|b%7Bc%7D%5E%60) [q](http://127.0.0.1:8080/a)"
+  },
+  {
+   "html": "<title> A &lt;b&gt; </title><body><h2>One</h2><table><tr><td>a</td><td>b</td></tr></table><a href=\"//other.example/x\">go</a> <a href=\"#top\">top</a> <a href=\"mailto:a@b.c\">mail</a><noscript>no</noscript>&#x391;&#946;&unknown;</body>",
+   "base": "not a base",
+   "title": "A <b>",
+   "text": "## One\n\na | b |\n\ngo top mail Αβ&unknown;"
+  },
+  {
+   "html": "<a href=\"/abs\">abs</a> <a href=\"rel\">rel</a> <a href=\"../up\">up</a> <a href=\"?x=2\">query</a> <a href=\"https://other.example/a b\">space</a>",
+   "base": "not a base",
+   "title": "",
+   "text": "abs rel up query space"
+  },
+  {
+   "html": "<a href='single'>s</a> <a href=bare>b</a> <a href = \"spaced\" class=x>sp</a> <a class=x href=\"later\">l</a> <a data-href=\"no\">data</a> <a nohref>none</a>",
+   "base": "not a base",
+   "title": "",
+   "text": "s b sp l data none"
+  },
+  {
+   "html": "<a href=\"javascript:alert(1)\">js</a> <a href=\"JAVASCRIPT:x\">JS</a> <a href=\"tel:123\">tel</a> <a href=\"data:text/plain,x\">data</a> <a href=\"ftp://files.example/x\">ftp</a> <a href=\"\">empty</a> <a href=\"  /trim  \">trim</a>",
+   "base": "not a base",
+   "title": "",
+   "text": "js JS tel data ftp empty trim"
+  },
+  {
+   "html": "<a href=\"/a\"></a><a href=\"/b\"> </a><a href=\"/c\"><img src=x></a><a href=\"/d\"><b>bold</b> text</a>",
+   "base": "not a base",
+   "title": "",
+   "text": "bold text"
+  },
+  {
+   "html": "<a href=\"/x?a=1&amp;b=2\">amp</a> <a href=\"/y?a=1&b=2\">raw</a> <a href=\"http://[bad\">bad</a> <a href=\"//\">no host</a> <a href=\"https://\">none</a>",
+   "base": "not a base",
+   "title": "",
+   "text": "amp raw bad no host none"
+  },
+  {
+   "html": "<a href=\"/one\">one <a href=\"/two\">two</a> three</a>",
+   "base": "not a base",
+   "title": "",
+   "text": "one two three"
+  },
+  {
+   "html": "<A HREF=\"/UP\">UP</A> <a href=\"/open\">never closed",
+   "base": "not a base",
+   "title": "",
+   "text": "UP never closed"
+  },
+  {
+   "html": "<a href=\"/Αθήνα?q=ελληνικά\">Αθήνα</a> <a href=\"/a%20b\">pct</a> <a href=\"/a/./b/../c\">dots</a>",
+   "base": "not a base",
+   "title": "",
+   "text": "Αθήνα pct dots"
+  },
+  {
+   "html": "<a\nhref=\"/nl\"\n>new\nline</a> <ahref=\"/no\">no</a> <abbr href=\"/no\">abbr</abbr> <a xhref=\"/no\">x</a> <a x-href=\"/hy\">hy</a>",
+   "base": "not a base",
+   "title": "",
+   "text": "new line no abbr x hy"
+  },
+  {
+   "html": "ſcript <ſcript>long s</ſcript> K <a href=\"/k\">K</a>",
+   "base": "not a base",
+   "title": "",
+   "text": "ſcript long s K K"
+  },
+  {
+   "html": "<a href='/q\"uote'>q</a> <a href=\"/a'p\">p</a> <a href=/bare>more</a>text</a>",
+   "base": "not a base",
+   "title": "",
+   "text": "q p moretext"
+  },
+  {
+   "html": "<a href=\"/x\">a</a\n> <a href=\"/y\">b</a >",
+   "base": "not a base",
+   "title": "",
+   "text": "a b"
+  },
+  {
+   "html": "<a href=\"//other.example\">o</a> <a href=\"http:/one\">one</a> <a href=\"HTTPS://UP.example/A\">up</a> <a href=\"http://user:pw@h.example/\">cred</a>",
+   "base": "not a base",
+   "title": "",
+   "text": "o one up cred"
+  },
+  {
+   "html": "<a href=\"/x\">[brackets]</a> <a href=\"/y)\">paren</a>",
+   "base": "not a base",
+   "title": "",
+   "text": "[brackets] paren"
+  },
+  {
+   "html": "text <a href=\"http://xn--mxahbxey0c.example/\">puny</a> <a href=\"http://παράδειγμα.example/δ\">idn</a> <a href=\"http://EXAMPLE.com:80/\">port</a> <a href=\"https://example.com:443/x\">tls</a> <a href=\"http://example.com:8080\">p</a>",
+   "base": "not a base",
+   "title": "",
+   "text": "text puny idn port tls p"
+  },
+  {
+   "html": "<a href=\"http://0x7f.1/\">hex</a> <a href=\"http://2130706433/\">int</a> <a href=\"http://[::1]:8080/x\">v6</a> <a href=\"http://1.2.3.4.5/\">five</a> <a href=\"http://a..b/\">dots</a> <a href=\"http://exa mple.com/\">sp</a>",
+   "base": "not a base",
+   "title": "",
+   "text": "hex int v6 five dots sp"
+  },
+  {
+   "html": "<a href=\"\\\\back\\slash\">bs</a> <a href=\"/a\tb\nc\">ws</a> <a href=\"/h#frag\">frag</a> <a href=\"/p?q=a b#f g\">q</a> <a href=\"/%zz%41\">pct</a> <a href=\"/a|b{c}^`\">odd</a> <a href=\"/a\"b\">q</a>",
+   "base": "not a base",
+   "title": "",
+   "text": "bs ws frag q pct odd q"
+  }
+ ],
+ "urls": [
+  {
+   "given": "https://example.com",
+   "base": null,
+   "url": {
+    "protocol": "https:",
+    "username": "",
+    "password": "",
+    "hostname": "example.com",
+    "port": "",
+    "pathname": "/",
+    "href": "https://example.com/"
+   }
+  },
+  {
+   "given": "HTTP://EXAMPLE.COM:80/A?b#c",
+   "base": null,
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "example.com",
+    "port": "",
+    "pathname": "/A",
+    "href": "http://example.com/A?b"
+   }
+  },
+  {
+   "given": "https://example.com:443/",
+   "base": null,
+   "url": {
+    "protocol": "https:",
+    "username": "",
+    "password": "",
+    "hostname": "example.com",
+    "port": "",
+    "pathname": "/",
+    "href": "https://example.com/"
+   }
+  },
+  {
+   "given": "http://example.com:8080/a/../b/./c",
+   "base": null,
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "example.com",
+    "port": "8080",
+    "pathname": "/b/c",
+    "href": "http://example.com:8080/b/c"
+   }
+  },
+  {
+   "given": "example.com",
+   "base": null,
+   "url": null
+  },
+  {
+   "given": "//example.com/x",
+   "base": null,
+   "url": null
+  },
+  {
+   "given": "/path",
+   "base": null,
+   "url": null
+  },
+  {
+   "given": "",
+   "base": null,
+   "url": null
+  },
+  {
+   "given": "http://user:pw@example.com/",
+   "base": null,
+   "url": {
+    "protocol": "http:",
+    "username": "user",
+    "password": "pw",
+    "hostname": "example.com",
+    "port": "",
+    "pathname": "/",
+    "href": "http://user:pw@example.com/"
+   }
+  },
+  {
+   "given": "http://user@example.com/",
+   "base": null,
+   "url": {
+    "protocol": "http:",
+    "username": "user",
+    "password": "",
+    "hostname": "example.com",
+    "port": "",
+    "pathname": "/",
+    "href": "http://user@example.com/"
+   }
+  },
+  {
+   "given": "http://:pw@example.com/",
+   "base": null,
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "pw",
+    "hostname": "example.com",
+    "port": "",
+    "pathname": "/",
+    "href": "http://:pw@example.com/"
+   }
+  },
+  {
+   "given": "http://@example.com/",
+   "base": null,
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "example.com",
+    "port": "",
+    "pathname": "/",
+    "href": "http://example.com/"
+   }
+  },
+  {
+   "given": "file:///etc/passwd",
+   "base": null,
+   "url": {
+    "protocol": "file:",
+    "username": "",
+    "password": "",
+    "hostname": "",
+    "port": "",
+    "pathname": "/etc/passwd",
+    "href": "file:///etc/passwd"
+   }
+  },
+  {
+   "given": "ftp://example.com/x",
+   "base": null,
+   "url": {
+    "protocol": "ftp:",
+    "username": "",
+    "password": "",
+    "hostname": "example.com",
+    "port": "",
+    "pathname": "/x",
+    "href": "ftp://example.com/x"
+   }
+  },
+  {
+   "given": "javascript:alert(1)",
+   "base": null,
+   "url": {
+    "protocol": "javascript:",
+    "username": "",
+    "password": "",
+    "hostname": "",
+    "port": "",
+    "pathname": "alert(1)",
+    "href": "javascript:alert(1)"
+   }
+  },
+  {
+   "given": "mailto:a@b.c",
+   "base": null,
+   "url": {
+    "protocol": "mailto:",
+    "username": "",
+    "password": "",
+    "hostname": "",
+    "port": "",
+    "pathname": "a@b.c",
+    "href": "mailto:a@b.c"
+   }
+  },
+  {
+   "given": "data:text/plain,x",
+   "base": null,
+   "url": {
+    "protocol": "data:",
+    "username": "",
+    "password": "",
+    "hostname": "",
+    "port": "",
+    "pathname": "text/plain,x",
+    "href": "data:text/plain,x"
+   }
+  },
+  {
+   "given": "http://",
+   "base": null,
+   "url": null
+  },
+  {
+   "given": "http:///x",
+   "base": null,
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "x",
+    "port": "",
+    "pathname": "/",
+    "href": "http://x/"
+   }
+  },
+  {
+   "given": "http:example.com",
+   "base": null,
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "example.com",
+    "port": "",
+    "pathname": "/",
+    "href": "http://example.com/"
+   }
+  },
+  {
+   "given": "http:/example.com",
+   "base": null,
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "example.com",
+    "port": "",
+    "pathname": "/",
+    "href": "http://example.com/"
+   }
+  },
+  {
+   "given": "http:\\\\example.com\\a",
+   "base": null,
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "example.com",
+    "port": "",
+    "pathname": "/a",
+    "href": "http://example.com/a"
+   }
+  },
+  {
+   "given": "https://exa mple.com/",
+   "base": null,
+   "url": null
+  },
+  {
+   "given": "http://[::1]/",
+   "base": null,
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "[::1]",
+    "port": "",
+    "pathname": "/",
+    "href": "http://[::1]/"
+   }
+  },
+  {
+   "given": "http://[::ffff:127.0.0.1]/",
+   "base": null,
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "[::ffff:7f00:1]",
+    "port": "",
+    "pathname": "/",
+    "href": "http://[::ffff:7f00:1]/"
+   }
+  },
+  {
+   "given": "http://[::ffff:7f00:1]:81/x",
+   "base": null,
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "[::ffff:7f00:1]",
+    "port": "81",
+    "pathname": "/x",
+    "href": "http://[::ffff:7f00:1]:81/x"
+   }
+  },
+  {
+   "given": "http://[fe80::1%25en0]/",
+   "base": null,
+   "url": null
+  },
+  {
+   "given": "http://0x7f.1/",
+   "base": null,
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "127.0.0.1",
+    "port": "",
+    "pathname": "/",
+    "href": "http://127.0.0.1/"
+   }
+  },
+  {
+   "given": "http://2130706433/",
+   "base": null,
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "127.0.0.1",
+    "port": "",
+    "pathname": "/",
+    "href": "http://127.0.0.1/"
+   }
+  },
+  {
+   "given": "http://017700000001/",
+   "base": null,
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "127.0.0.1",
+    "port": "",
+    "pathname": "/",
+    "href": "http://127.0.0.1/"
+   }
+  },
+  {
+   "given": "http://127.1/",
+   "base": null,
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "127.0.0.1",
+    "port": "",
+    "pathname": "/",
+    "href": "http://127.0.0.1/"
+   }
+  },
+  {
+   "given": "http://0/",
+   "base": null,
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "0.0.0.0",
+    "port": "",
+    "pathname": "/",
+    "href": "http://0.0.0.0/"
+   }
+  },
+  {
+   "given": "http://1.2.3.4.5/",
+   "base": null,
+   "url": null
+  },
+  {
+   "given": "http://256.1.1.1/",
+   "base": null,
+   "url": null
+  },
+  {
+   "given": "http://0.0.0.0/",
+   "base": null,
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "0.0.0.0",
+    "port": "",
+    "pathname": "/",
+    "href": "http://0.0.0.0/"
+   }
+  },
+  {
+   "given": "http://127.0.0.1:1/x",
+   "base": null,
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "127.0.0.1",
+    "port": "1",
+    "pathname": "/x",
+    "href": "http://127.0.0.1:1/x"
+   }
+  },
+  {
+   "given": "http://localhost./",
+   "base": null,
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "localhost.",
+    "port": "",
+    "pathname": "/",
+    "href": "http://localhost./"
+   }
+  },
+  {
+   "given": "http://LOCALHOST/",
+   "base": null,
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "localhost",
+    "port": "",
+    "pathname": "/",
+    "href": "http://localhost/"
+   }
+  },
+  {
+   "given": "http://παράδειγμα.example/δρόμος?ερώτηση=ναι#τμήμα",
+   "base": null,
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "xn--hxajbheg2az3al.example",
+    "port": "",
+    "pathname": "/%CE%B4%CF%81%CF%8C%CE%BC%CE%BF%CF%82",
+    "href": "http://xn--hxajbheg2az3al.example/%CE%B4%CF%81%CF%8C%CE%BC%CE%BF%CF%82?%CE%B5%CF%81%CF%8E%CF%84%CE%B7%CF%83%CE%B7=%CE%BD%CE%B1%CE%B9"
+   }
+  },
+  {
+   "given": "http://xn--mxahbxey0c.example/",
+   "base": null,
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "xn--mxahbxey0c.example",
+    "port": "",
+    "pathname": "/",
+    "href": "http://xn--mxahbxey0c.example/"
+   }
+  },
+  {
+   "given": "http://example.com/a b?c d#e f",
+   "base": null,
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "example.com",
+    "port": "",
+    "pathname": "/a%20b",
+    "href": "http://example.com/a%20b?c%20d"
+   }
+  },
+  {
+   "given": "http://example.com/%41%zz?%41",
+   "base": null,
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "example.com",
+    "port": "",
+    "pathname": "/%41%zz",
+    "href": "http://example.com/%41%zz?%41"
+   }
+  },
+  {
+   "given": "http://example.com:99999/",
+   "base": null,
+   "url": null
+  },
+  {
+   "given": "http://example.com:/",
+   "base": null,
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "example.com",
+    "port": "",
+    "pathname": "/",
+    "href": "http://example.com/"
+   }
+  },
+  {
+   "given": "http://example.com:0/",
+   "base": null,
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "example.com",
+    "port": "0",
+    "pathname": "/",
+    "href": "http://example.com:0/"
+   }
+  },
+  {
+   "given": "  http://example.com/trim  ",
+   "base": null,
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "example.com",
+    "port": "",
+    "pathname": "/trim",
+    "href": "http://example.com/trim"
+   }
+  },
+  {
+   "given": "http://example.com/\ttab\nnl",
+   "base": null,
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "example.com",
+    "port": "",
+    "pathname": "/tabnl",
+    "href": "http://example.com/tabnl"
+   }
+  },
+  {
+   "given": "http://example.com/#",
+   "base": null,
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "example.com",
+    "port": "",
+    "pathname": "/",
+    "href": "http://example.com/"
+   }
+  },
+  {
+   "given": "http://example.com/?",
+   "base": null,
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "example.com",
+    "port": "",
+    "pathname": "/",
+    "href": "http://example.com/?"
+   }
+  },
+  {
+   "given": "http://example.com/a#b#c",
+   "base": null,
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "example.com",
+    "port": "",
+    "pathname": "/a",
+    "href": "http://example.com/a"
+   }
+  },
+  {
+   "given": "http://a..b/",
+   "base": null,
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "a..b",
+    "port": "",
+    "pathname": "/",
+    "href": "http://a..b/"
+   }
+  },
+  {
+   "given": "http://a_b.example/",
+   "base": null,
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "a_b.example",
+    "port": "",
+    "pathname": "/",
+    "href": "http://a_b.example/"
+   }
+  },
+  {
+   "given": "http://-a.example/",
+   "base": null,
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "-a.example",
+    "port": "",
+    "pathname": "/",
+    "href": "http://-a.example/"
+   }
+  },
+  {
+   "given": "http://example.com./x",
+   "base": null,
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "example.com.",
+    "port": "",
+    "pathname": "/x",
+    "href": "http://example.com./x"
+   }
+  },
+  {
+   "given": "http://1.2.3/",
+   "base": null,
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "1.2.0.3",
+    "port": "",
+    "pathname": "/",
+    "href": "http://1.2.0.3/"
+   }
+  },
+  {
+   "given": "/next",
+   "base": "http://site.example/a/b",
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "site.example",
+    "port": "",
+    "pathname": "/next",
+    "href": "http://site.example/next"
+   }
+  },
+  {
+   "given": "next",
+   "base": "http://site.example/a/b",
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "site.example",
+    "port": "",
+    "pathname": "/a/next",
+    "href": "http://site.example/a/next"
+   }
+  },
+  {
+   "given": "../up",
+   "base": "http://site.example/a/b/c",
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "site.example",
+    "port": "",
+    "pathname": "/a/up",
+    "href": "http://site.example/a/up"
+   }
+  },
+  {
+   "given": "?q=2",
+   "base": "http://site.example/a/b?q=1#f",
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "site.example",
+    "port": "",
+    "pathname": "/a/b",
+    "href": "http://site.example/a/b?q=2"
+   }
+  },
+  {
+   "given": "#only",
+   "base": "http://site.example/a/b?q=1",
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "site.example",
+    "port": "",
+    "pathname": "/a/b",
+    "href": "http://site.example/a/b?q=1"
+   }
+  },
+  {
+   "given": "//other.example/x",
+   "base": "https://site.example/a",
+   "url": {
+    "protocol": "https:",
+    "username": "",
+    "password": "",
+    "hostname": "other.example",
+    "port": "",
+    "pathname": "/x",
+    "href": "https://other.example/x"
+   }
+  },
+  {
+   "given": "https://other.example/",
+   "base": "http://site.example/a",
+   "url": {
+    "protocol": "https:",
+    "username": "",
+    "password": "",
+    "hostname": "other.example",
+    "port": "",
+    "pathname": "/",
+    "href": "https://other.example/"
+   }
+  },
+  {
+   "given": "http://10.0.0.1/inside",
+   "base": "http://site.example/",
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "10.0.0.1",
+    "port": "",
+    "pathname": "/inside",
+    "href": "http://10.0.0.1/inside"
+   }
+  },
+  {
+   "given": "file:///etc/passwd",
+   "base": "http://site.example/",
+   "url": {
+    "protocol": "file:",
+    "username": "",
+    "password": "",
+    "hostname": "",
+    "port": "",
+    "pathname": "/etc/passwd",
+    "href": "file:///etc/passwd"
+   }
+  },
+  {
+   "given": "",
+   "base": "http://site.example/a?b#c",
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "site.example",
+    "port": "",
+    "pathname": "/a",
+    "href": "http://site.example/a?b"
+   }
+  },
+  {
+   "given": "http:next",
+   "base": "http://site.example/a/b",
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "site.example",
+    "port": "",
+    "pathname": "/a/next",
+    "href": "http://site.example/a/next"
+   }
+  },
+  {
+   "given": "https:next",
+   "base": "http://site.example/a/b",
+   "url": {
+    "protocol": "https:",
+    "username": "",
+    "password": "",
+    "hostname": "next",
+    "port": "",
+    "pathname": "/",
+    "href": "https://next/"
+   }
+  },
+  {
+   "given": " /sp ",
+   "base": "http://site.example/a",
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "site.example",
+    "port": "",
+    "pathname": "/sp",
+    "href": "http://site.example/sp"
+   }
+  },
+  {
+   "given": "\\\\evil.example/x",
+   "base": "http://site.example/a",
+   "url": {
+    "protocol": "http:",
+    "username": "",
+    "password": "",
+    "hostname": "evil.example",
+    "port": "",
+    "pathname": "/x",
+    "href": "http://evil.example/x"
+   }
+  }
+ ],
+ "texts": [
+  {
+   "label": null,
+   "bytes": "706c61696e20ce91ceb2ceb320e282ac",
+   "text": "plain Αβγ €"
+  },
+  {
+   "label": null,
+   "bytes": "efbbbf776974682061206d61726b",
+   "text": "with a mark"
+  },
+  {
+   "label": null,
+   "bytes": "ff41c3",
+   "text": "�A�"
+  },
+  {
+   "label": null,
+   "bytes": "fffe4100",
+   "text": "��A\u0000"
+  },
+  {
+   "label": "utf-8",
+   "bytes": "ce91ceb2ceb3",
+   "text": "Αβγ"
+  },
+  {
+   "label": "UTF8",
+   "bytes": "efbbbfce91ceb2ceb3",
+   "text": "Αβγ"
+  },
+  {
+   "label": "utf-8",
+   "bytes": "c328a0a1e282",
+   "text": "�(���"
+  },
+  {
+   "label": "windows-1253",
+   "bytes": "c1e2e3a4",
+   "text": "Αβγ¤"
+  },
+  {
+   "label": "WINDOWS-1253",
+   "bytes": "c1e2e3",
+   "text": "Αβγ"
+  },
+  {
+   "label": "iso-8859-7",
+   "bytes": "c1e2e3a4",
+   "text": "Αβγ€"
+  },
+  {
+   "label": "greek",
+   "bytes": "c1e2e3",
+   "text": "Αβγ"
+  },
+  {
+   "label": "ISO_8859-7",
+   "bytes": "c1e2e3",
+   "text": "Αβγ"
+  },
+  {
+   "label": "windows-1252",
+   "bytes": "e9809f",
+   "text": "é€Ÿ"
+  },
+  {
+   "label": "iso-8859-1",
+   "bytes": "e9809f",
+   "text": "é€Ÿ"
+  },
+  {
+   "label": "latin1",
+   "bytes": "e9809f",
+   "text": "é€Ÿ"
+  },
+  {
+   "label": "ascii",
+   "bytes": "41e9",
+   "text": "Aé"
+  },
+  {
+   "label": "us-ascii",
+   "bytes": "41e9",
+   "text": "Aé"
+  },
+  {
+   "label": "utf-16le",
+   "bytes": "fffe9103b203",
+   "text": "Αβ"
+  },
+  {
+   "label": "utf-16le",
+   "bytes": "9103b203",
+   "text": "Αβ"
+  },
+  {
+   "label": "utf-16",
+   "bytes": "9103b203",
+   "text": "Αβ"
+  },
+  {
+   "label": "utf-16be",
+   "bytes": "feff039103b2",
+   "text": "Αβ"
+  },
+  {
+   "label": "utf-16be",
+   "bytes": "039103b2",
+   "text": "Αβ"
+  },
+  {
+   "label": "utf-16le",
+   "bytes": "efbbbf4100",
+   "text": "믯䆿�"
+  },
+  {
+   "label": "utf-8",
+   "bytes": "fffe4100",
+   "text": "��A\u0000"
+  },
+  {
+   "label": "shift_jis",
+   "bytes": "82a0",
+   "text": "あ"
+  },
+  {
+   "label": "euc-kr",
+   "bytes": "b0a1",
+   "text": "가"
+  },
+  {
+   "label": "gbk",
+   "bytes": "c4e3",
+   "text": "你"
+  },
+  {
+   "label": "big5",
+   "bytes": "a741",
+   "text": "你"
+  },
+  {
+   "label": "koi8-r",
+   "bytes": "c1c2",
+   "text": "аб"
+  },
+  {
+   "label": "iso-8859-2",
+   "bytes": "b1",
+   "text": "ą"
+  },
+  {
+   "label": "windows-1251",
+   "bytes": "c0",
+   "text": "А"
+  },
+  {
+   "label": "x-user-defined",
+   "bytes": "80ff",
+   "text": ""
+  },
+  {
+   "label": "replacement",
+   "bytes": "41",
+   "text": "A"
+  },
+  {
+   "label": "iso-2022-kr",
+   "bytes": "41",
+   "text": "A"
+  },
+  {
+   "label": "nonsense",
+   "bytes": "66616c6c6261636b20ce91ceb2ceb3",
+   "text": "fallback Αβγ"
+  },
+  {
+   "label": "utf-7",
+   "bytes": "2b414441",
+   "text": "+ADA"
+  },
+  {
+   "label": "",
+   "bytes": "41",
+   "text": "A"
+  },
+  {
+   "label": "utf_8",
+   "bytes": "41",
+   "text": "A"
+  },
+  {
+   "label": "unicode-1-1-utf-8",
+   "bytes": "ce91",
+   "text": "Α"
+  },
+  {
+   "label": "x-cp1253",
+   "bytes": "c1",
+   "text": "Α"
+  },
+  {
+   "label": "cp1253",
+   "bytes": "c1",
+   "text": "Α"
+  },
+  {
+   "label": "1253",
+   "bytes": "c1",
+   "text": "�"
+  }
+ ]
+}

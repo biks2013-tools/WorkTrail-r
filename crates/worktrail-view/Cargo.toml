@@ -1,0 +1,21 @@
+[package]
+name = "worktrail-view"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+# What a window decides, without a window (docs/design/project-design.md, section 5). It may depend on the core and
+# the contract only: no user interface crate, no runtime, no platform (crates/worktrail-core/tests/layers.rs).
+[dependencies]
+worktrail-core = { path = "../worktrail-core" }
+worktrail-contract = { path = "../worktrail-contract" }
+serde.workspace = true
+serde_json.workspace = true
+regex.workspace = true
+jiff.workspace = true
+icu_collator.workspace = true
+unicode-segmentation.workspace = true
+
+# The tests run the real commands in process, on temporary folders, through the command line's library.
+[dev-dependencies]
+worktrail = { path = "../worktrail" }

@@ -1,0 +1,13 @@
+[package]
+name = "spike7"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+block2 = "0.6.2"
+gpui-kit = "0.13.0"
+gpui-webview = "0.13.0"
+objc2 = "0.6.5"
+objc2-foundation = "0.3.2"
+objc2-web-kit = { version = "0.3.2", features = ["WKContentRuleListStore", "WKContentRuleList", "WKUserContentController", "block2"] }
+wry = "0.57.3"

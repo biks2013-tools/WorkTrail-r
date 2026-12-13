@@ -1,0 +1,608 @@
+# Measured on macOS 26 (locale en_US@rg=grzzzz): a.localizedStandardCompare(b) for each line "[a] [b] <|=|>".
+[a] [b] <
+[a] [á] <
+[a] [Á] <
+[a] [doc1.pdf] <
+[a] [doc10.pdf] <
+[a] [doc2.pdf] <
+[a] [x 2] <
+[a] [x2] <
+[a] [x02] <
+[a] [x002] <
+[a] [Ζωή] <
+[a] [ζωή] <
+[a] [anna] <
+[a] [a b] <
+[a] [ab] <
+[a] [résumé] <
+[a] [resume] <
+[a] [ä] <
+[a] [ae] <
+[a] [straße] <
+[a] [strasse] <
+[A] [a] >
+[A] [b] <
+[A] [B] <
+[A] [á] <
+[A] [Á] <
+[A] [doc1.pdf] <
+[A] [Doc1.pdf] <
+[A] [doc10.pdf] <
+[A] [Doc2.pdf] <
+[A] [doc2.pdf] <
+[A] [x 2] <
+[A] [x2] <
+[A] [x02] <
+[A] [x002] <
+[A] [Ζωή] <
+[A] [ζωή] <
+[A] [anna] <
+[A] [Contracts] <
+[A] [Contracts 2] <
+[A] [_a] >
+[A] [a b] <
+[A] [ab] <
+[A] [résumé] <
+[A] [resume] <
+[A] [Resume] <
+[A] [ä] <
+[A] [ae] <
+[A] [straße] <
+[A] [strasse] <
+[b] [á] >
+[b] [Á] >
+[b] [doc1.pdf] <
+[b] [doc10.pdf] <
+[b] [doc2.pdf] <
+[b] [x 2] <
+[b] [x2] <
+[b] [x02] <
+[b] [x002] <
+[b] [Ζωή] <
+[b] [ζωή] <
+[b] [résumé] <
+[b] [resume] <
+[b] [ä] >
+[b] [straße] <
+[b] [strasse] <
+[B] [a] >
+[B] [b] >
+[B] [á] >
+[B] [Á] >
+[B] [doc1.pdf] <
+[B] [Doc1.pdf] <
+[B] [doc10.pdf] <
+[B] [Doc2.pdf] <
+[B] [doc2.pdf] <
+[B] [x 2] <
+[B] [x2] <
+[B] [x02] <
+[B] [x002] <
+[B] [Ζωή] <
+[B] [ζωή] <
+[B] [anna] >
+[B] [Contracts] <
+[B] [Contracts 2] <
+[B] [_a] >
+[B] [a b] >
+[B] [ab] >
+[B] [résumé] <
+[B] [resume] <
+[B] [Resume] <
+[B] [ä] >
+[B] [ae] >
+[B] [straße] <
+[B] [strasse] <
+[á] [Ζωή] <
+[á] [ζωή] <
+[á] [ä] <
+[Á] [á] >
+[Á] [Ζωή] <
+[Á] [ζωή] <
+[Á] [ä] <
+[doc1.pdf] [á] >
+[doc1.pdf] [Á] >
+[doc1.pdf] [doc10.pdf] <
+[doc1.pdf] [doc2.pdf] <
+[doc1.pdf] [x 2] <
+[doc1.pdf] [x2] <
+[doc1.pdf] [x02] <
+[doc1.pdf] [x002] <
+[doc1.pdf] [Ζωή] <
+[doc1.pdf] [ζωή] <
+[doc1.pdf] [résumé] <
+[doc1.pdf] [resume] <
+[doc1.pdf] [ä] >
+[doc1.pdf] [straße] <
+[doc1.pdf] [strasse] <
+[Doc1.pdf] [a] >
+[Doc1.pdf] [b] >
+[Doc1.pdf] [á] >
+[Doc1.pdf] [Á] >
+[Doc1.pdf] [doc1.pdf] >
+[Doc1.pdf] [doc10.pdf] <
+[Doc1.pdf] [Doc2.pdf] <
+[Doc1.pdf] [doc2.pdf] <
+[Doc1.pdf] [x 2] <
+[Doc1.pdf] [x2] <
+[Doc1.pdf] [x02] <
+[Doc1.pdf] [x002] <
+[Doc1.pdf] [Ζωή] <
+[Doc1.pdf] [ζωή] <
+[Doc1.pdf] [anna] >
+[Doc1.pdf] [_a] >
+[Doc1.pdf] [a b] >
+[Doc1.pdf] [ab] >
+[Doc1.pdf] [résumé] <
+[Doc1.pdf] [resume] <
+[Doc1.pdf] [Resume] <
+[Doc1.pdf] [ä] >
+[Doc1.pdf] [ae] >
+[Doc1.pdf] [straße] <
+[Doc1.pdf] [strasse] <
+[doc10.pdf] [á] >
+[doc10.pdf] [Á] >
+[doc10.pdf] [doc2.pdf] >
+[doc10.pdf] [x 2] <
+[doc10.pdf] [x2] <
+[doc10.pdf] [x02] <
+[doc10.pdf] [x002] <
+[doc10.pdf] [Ζωή] <
+[doc10.pdf] [ζωή] <
+[doc10.pdf] [résumé] <
+[doc10.pdf] [resume] <
+[doc10.pdf] [ä] >
+[doc10.pdf] [straße] <
+[doc10.pdf] [strasse] <
+[Doc2.pdf] [a] >
+[Doc2.pdf] [b] >
+[Doc2.pdf] [á] >
+[Doc2.pdf] [Á] >
+[Doc2.pdf] [doc1.pdf] >
+[Doc2.pdf] [doc10.pdf] <
+[Doc2.pdf] [doc2.pdf] >
+[Doc2.pdf] [x 2] <
+[Doc2.pdf] [x2] <
+[Doc2.pdf] [x02] <
+[Doc2.pdf] [x002] <
+[Doc2.pdf] [Ζωή] <
+[Doc2.pdf] [ζωή] <
+[Doc2.pdf] [anna] >
+[Doc2.pdf] [_a] >
+[Doc2.pdf] [a b] >
+[Doc2.pdf] [ab] >
+[Doc2.pdf] [résumé] <
+[Doc2.pdf] [resume] <
+[Doc2.pdf] [Resume] <
+[Doc2.pdf] [ä] >
+[Doc2.pdf] [ae] >
+[Doc2.pdf] [straße] <
+[Doc2.pdf] [strasse] <
+[doc2.pdf] [á] >
+[doc2.pdf] [Á] >
+[doc2.pdf] [x 2] <
+[doc2.pdf] [x2] <
+[doc2.pdf] [x02] <
+[doc2.pdf] [x002] <
+[doc2.pdf] [Ζωή] <
+[doc2.pdf] [ζωή] <
+[doc2.pdf] [résumé] <
+[doc2.pdf] [resume] <
+[doc2.pdf] [ä] >
+[doc2.pdf] [straße] <
+[doc2.pdf] [strasse] <
+[x 2] [á] >
+[x 2] [Á] >
+[x 2] [x2] <
+[x 2] [x02] <
+[x 2] [x002] <
+[x 2] [Ζωή] <
+[x 2] [ζωή] <
+[x 2] [ä] >
+[x2] [á] >
+[x2] [Á] >
+[x2] [Ζωή] <
+[x2] [ζωή] <
+[x2] [ä] >
+[x02] [á] >
+[x02] [Á] >
+[x02] [x2] >
+[x02] [Ζωή] <
+[x02] [ζωή] <
+[x02] [ä] >
+[x002] [á] >
+[x002] [Á] >
+[x002] [x2] >
+[x002] [x02] >
+[x002] [Ζωή] <
+[x002] [ζωή] <
+[x002] [ä] >
+[Ζωή] [ζωή] >
+[anna] [b] <
+[anna] [á] >
+[anna] [Á] >
+[anna] [doc1.pdf] <
+[anna] [doc10.pdf] <
+[anna] [doc2.pdf] <
+[anna] [x 2] <
+[anna] [x2] <
+[anna] [x02] <
+[anna] [x002] <
+[anna] [Ζωή] <
+[anna] [ζωή] <
+[anna] [résumé] <
+[anna] [resume] <
+[anna] [ä] >
+[anna] [straße] <
+[anna] [strasse] <
+[] [a] <
+[] [A] <
+[] [b] <
+[] [B] <
+[] [á] <
+[] [Á] <
+[] [doc1.pdf] <
+[] [Doc1.pdf] <
+[] [doc10.pdf] <
+[] [Doc2.pdf] <
+[] [doc2.pdf] <
+[] [x 2] <
+[] [x2] <
+[] [x02] <
+[] [x002] <
+[] [Ζωή] <
+[] [ζωή] <
+[] [anna] <
+[] [Contracts] <
+[] [Contracts 2] <
+[] [_a] <
+[] [-a] <
+[] [1] <
+[] [01] <
+[] [a b] <
+[] [ab] <
+[] [résumé] <
+[] [resume] <
+[] [Resume] <
+[] [ä] <
+[] [ae] <
+[] [straße] <
+[] [strasse] <
+[Contracts] [a] >
+[Contracts] [b] >
+[Contracts] [á] >
+[Contracts] [Á] >
+[Contracts] [doc1.pdf] <
+[Contracts] [Doc1.pdf] <
+[Contracts] [doc10.pdf] <
+[Contracts] [Doc2.pdf] <
+[Contracts] [doc2.pdf] <
+[Contracts] [x 2] <
+[Contracts] [x2] <
+[Contracts] [x02] <
+[Contracts] [x002] <
+[Contracts] [Ζωή] <
+[Contracts] [ζωή] <
+[Contracts] [anna] >
+[Contracts] [Contracts 2] <
+[Contracts] [_a] >
+[Contracts] [a b] >
+[Contracts] [ab] >
+[Contracts] [résumé] <
+[Contracts] [resume] <
+[Contracts] [Resume] <
+[Contracts] [ä] >
+[Contracts] [ae] >
+[Contracts] [straße] <
+[Contracts] [strasse] <
+[Contracts 2] [a] >
+[Contracts 2] [b] >
+[Contracts 2] [á] >
+[Contracts 2] [Á] >
+[Contracts 2] [doc1.pdf] <
+[Contracts 2] [Doc1.pdf] <
+[Contracts 2] [doc10.pdf] <
+[Contracts 2] [Doc2.pdf] <
+[Contracts 2] [doc2.pdf] <
+[Contracts 2] [x 2] <
+[Contracts 2] [x2] <
+[Contracts 2] [x02] <
+[Contracts 2] [x002] <
+[Contracts 2] [Ζωή] <
+[Contracts 2] [ζωή] <
+[Contracts 2] [anna] >
+[Contracts 2] [_a] >
+[Contracts 2] [a b] >
+[Contracts 2] [ab] >
+[Contracts 2] [résumé] <
+[Contracts 2] [resume] <
+[Contracts 2] [Resume] <
+[Contracts 2] [ä] >
+[Contracts 2] [ae] >
+[Contracts 2] [straße] <
+[Contracts 2] [strasse] <
+[_a] [a] <
+[_a] [b] <
+[_a] [á] <
+[_a] [Á] <
+[_a] [doc1.pdf] <
+[_a] [doc10.pdf] <
+[_a] [doc2.pdf] <
+[_a] [x 2] <
+[_a] [x2] <
+[_a] [x02] <
+[_a] [x002] <
+[_a] [Ζωή] <
+[_a] [ζωή] <
+[_a] [anna] <
+[_a] [a b] <
+[_a] [ab] <
+[_a] [résumé] <
+[_a] [resume] <
+[_a] [ä] <
+[_a] [ae] <
+[_a] [straße] <
+[_a] [strasse] <
+[-a] [a] <
+[-a] [A] <
+[-a] [b] <
+[-a] [B] <
+[-a] [á] <
+[-a] [Á] <
+[-a] [doc1.pdf] <
+[-a] [Doc1.pdf] <
+[-a] [doc10.pdf] <
+[-a] [Doc2.pdf] <
+[-a] [doc2.pdf] <
+[-a] [x 2] <
+[-a] [x2] <
+[-a] [x02] <
+[-a] [x002] <
+[-a] [Ζωή] <
+[-a] [ζωή] <
+[-a] [anna] <
+[-a] [Contracts] <
+[-a] [Contracts 2] <
+[-a] [_a] >
+[-a] [1] <
+[-a] [01] <
+[-a] [a b] <
+[-a] [ab] <
+[-a] [résumé] <
+[-a] [resume] <
+[-a] [Resume] <
+[-a] [ä] <
+[-a] [ae] <
+[-a] [straße] <
+[-a] [strasse] <
+[1] [a] <
+[1] [A] <
+[1] [b] <
+[1] [B] <
+[1] [á] <
+[1] [Á] <
+[1] [doc1.pdf] <
+[1] [Doc1.pdf] <
+[1] [doc10.pdf] <
+[1] [Doc2.pdf] <
+[1] [doc2.pdf] <
+[1] [x 2] <
+[1] [x2] <
+[1] [x02] <
+[1] [x002] <
+[1] [Ζωή] <
+[1] [ζωή] <
+[1] [anna] <
+[1] [Contracts] <
+[1] [Contracts 2] <
+[1] [_a] >
+[1] [a b] <
+[1] [ab] <
+[1] [résumé] <
+[1] [resume] <
+[1] [Resume] <
+[1] [ä] <
+[1] [ae] <
+[1] [straße] <
+[1] [strasse] <
+[01] [a] <
+[01] [A] <
+[01] [b] <
+[01] [B] <
+[01] [á] <
+[01] [Á] <
+[01] [doc1.pdf] <
+[01] [Doc1.pdf] <
+[01] [doc10.pdf] <
+[01] [Doc2.pdf] <
+[01] [doc2.pdf] <
+[01] [x 2] <
+[01] [x2] <
+[01] [x02] <
+[01] [x002] <
+[01] [Ζωή] <
+[01] [ζωή] <
+[01] [anna] <
+[01] [Contracts] <
+[01] [Contracts 2] <
+[01] [_a] >
+[01] [1] >
+[01] [a b] <
+[01] [ab] <
+[01] [résumé] <
+[01] [resume] <
+[01] [Resume] <
+[01] [ä] <
+[01] [ae] <
+[01] [straße] <
+[01] [strasse] <
+[a b] [b] <
+[a b] [á] >
+[a b] [Á] >
+[a b] [doc1.pdf] <
+[a b] [doc10.pdf] <
+[a b] [doc2.pdf] <
+[a b] [x 2] <
+[a b] [x2] <
+[a b] [x02] <
+[a b] [x002] <
+[a b] [Ζωή] <
+[a b] [ζωή] <
+[a b] [anna] <
+[a b] [ab] <
+[a b] [résumé] <
+[a b] [resume] <
+[a b] [ä] >
+[a b] [ae] <
+[a b] [straße] <
+[a b] [strasse] <
+[ab] [b] <
+[ab] [á] >
+[ab] [Á] >
+[ab] [doc1.pdf] <
+[ab] [doc10.pdf] <
+[ab] [doc2.pdf] <
+[ab] [x 2] <
+[ab] [x2] <
+[ab] [x02] <
+[ab] [x002] <
+[ab] [Ζωή] <
+[ab] [ζωή] <
+[ab] [anna] <
+[ab] [résumé] <
+[ab] [resume] <
+[ab] [ä] >
+[ab] [ae] <
+[ab] [straße] <
+[ab] [strasse] <
+[résumé] [á] >
+[résumé] [Á] >
+[résumé] [x 2] <
+[résumé] [x2] <
+[résumé] [x02] <
+[résumé] [x002] <
+[résumé] [Ζωή] <
+[résumé] [ζωή] <
+[résumé] [ä] >
+[résumé] [straße] <
+[résumé] [strasse] <
+[resume] [á] >
+[resume] [Á] >
+[resume] [x 2] <
+[resume] [x2] <
+[resume] [x02] <
+[resume] [x002] <
+[resume] [Ζωή] <
+[resume] [ζωή] <
+[resume] [résumé] <
+[resume] [ä] >
+[resume] [straße] <
+[resume] [strasse] <
+[Resume] [a] >
+[Resume] [b] >
+[Resume] [á] >
+[Resume] [Á] >
+[Resume] [doc1.pdf] >
+[Resume] [doc10.pdf] >
+[Resume] [doc2.pdf] >
+[Resume] [x 2] <
+[Resume] [x2] <
+[Resume] [x02] <
+[Resume] [x002] <
+[Resume] [Ζωή] <
+[Resume] [ζωή] <
+[Resume] [anna] >
+[Resume] [_a] >
+[Resume] [a b] >
+[Resume] [ab] >
+[Resume] [résumé] <
+[Resume] [resume] >
+[Resume] [ä] >
+[Resume] [ae] >
+[Resume] [straße] <
+[Resume] [strasse] <
+[ä] [Ζωή] <
+[ä] [ζωή] <
+[ae] [b] <
+[ae] [á] >
+[ae] [Á] >
+[ae] [doc1.pdf] <
+[ae] [doc10.pdf] <
+[ae] [doc2.pdf] <
+[ae] [x 2] <
+[ae] [x2] <
+[ae] [x02] <
+[ae] [x002] <
+[ae] [Ζωή] <
+[ae] [ζωή] <
+[ae] [anna] <
+[ae] [résumé] <
+[ae] [resume] <
+[ae] [ä] >
+[ae] [straße] <
+[ae] [strasse] <
+[straße] [á] >
+[straße] [Á] >
+[straße] [x 2] <
+[straße] [x2] <
+[straße] [x02] <
+[straße] [x002] <
+[straße] [Ζωή] <
+[straße] [ζωή] <
+[straße] [ä] >
+[strasse] [á] >
+[strasse] [Á] >
+[strasse] [x 2] <
+[strasse] [x2] <
+[strasse] [x02] <
+[strasse] [x002] <
+[strasse] [Ζωή] <
+[strasse] [ζωή] <
+[strasse] [ä] >
+[strasse] [straße] <
+[a] [a] =
+[01] [1] >
+[1] [01] <
+[x1y] [x01y] <
+[a1] [a01] <
+[ａ] [a] >
+[a] [ａ] <
+[é] [é] >
+[é] [é] <
+[Ab] [aB] >
+[aB] [Ab] <
+[1.5] [1.10] <
+[v1.2] [v1.10] <
+[a-b] [ab] <
+[a-b] [a b] >
+[ß] [ss] >
+[ss] [ß] <
+[Œ] [oe] >
+[½] [1/2] >
+[Ⅻ] [12] >
+[١٢] [12] >
+[] [a] <
+[A] [a] >
+[x-1] [x1] <
+[é01] [é1] >
+[é01] [é1] <
+[a01b1] [a1b01] >
+[a1b01] [a01b1] <
+[a] [a​] <
+[a​] [a] >
+[ab] [a​b] <
+[x01] [x1] >
+[A01] [a1] >
+[a01] [A1] <
+[Ａ1] [a01] >
+[１] [1] >
+[1] [１] <
+[01] [１] <
+[a1] [a١] <
+[a0] [a00] <
+[a00] [a0] >
+[a0] [a] >
+[é] [É] <
+[é] [É] <
+[ä] [ä] >
+[Ä] [ä] >

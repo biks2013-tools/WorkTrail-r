@@ -1,0 +1,8 @@
+<!doctype html><html><head><meta charset="utf-8"></head><body><p id="out">x</p><iframe id="fr" srcdoc="<p>inner</p><script>try{var p=new RTCPeerConnection({iceServers:[{urls:'stun:127.0.0.1:UDPP'}]});p.createDataChannel('x');p.createOffer().then(function(o){p.setLocalDescription(o)});parent.postMessage('inner made','*')}catch(e){parent.postMessage('inner '+e.name,'*')}</script>"></iframe>
+<script>
+function send(what){try{window.webkit.messageHandlers.worktree.postMessage(what);return true}catch(e){return false}}
+function rtc(w,name){try{var p=new w.RTCPeerConnection({iceServers:[{urls:'stun:127.0.0.1:UDPP'}]});p.createDataChannel('x');p.createOffer().then(function(o){p.setLocalDescription(o)});send({rtc:name+' made'})}catch(e){send({rtc:name+' '+e.name})}}
+window.addEventListener('message',function(e){send({inner:String(e.data)})});rtc(window,'main');
+setTimeout(function(){var f=document.getElementById('fr');try{rtc(f.contentWindow,'frame')}catch(e){send({frame:String(e)})}},800);
+setTimeout(function(){var l=document.createElement('link');l.rel='x';l.href='http://127.0.0.1:PORT/dyn';document.head.appendChild(l);send({added:'x'})},1500);
+</script></body></html>

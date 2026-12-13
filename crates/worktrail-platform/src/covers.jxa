@@ -1,0 +1,25 @@
+ObjC.import("Quartz"); ObjC.import("AppKit");
+function run(argv) {
+  const wide = Number(argv[0]); let made = 0;
+  for (let i = 1; i + 2 < argv.length; i += 3) {
+    const doc = $.PDFDocument.alloc.initWithURL($.NSURL.fileURLWithPath(argv[i]));
+    const n = Number(argv[i + 1]);
+    if (doc.isNil() || !(n >= 1 && n <= doc.pageCount)) continue;
+    const page = doc.pageAtIndex(n - 1);
+    const box = page.boundsForBox($.kPDFDisplayBoxCropBox);
+    const scale = wide / box.size.width;
+    const w = Math.round(box.size.width * scale), h = Math.round(box.size.height * scale);
+    const rep = $.NSBitmapImageRep.alloc.initWithBitmapDataPlanesPixelsWidePixelsHighBitsPerSampleSamplesPerPixelHasAlphaIsPlanarColorSpaceNameBytesPerRowBitsPerPixel(null, w, h, 8, 4, true, false, $.NSDeviceRGBColorSpace, 0, 0);
+    const context = $.NSGraphicsContext.graphicsContextWithBitmapImageRep(rep);
+    $.NSGraphicsContext.saveGraphicsState;
+    $.NSGraphicsContext.setCurrentContext(context);
+    $.NSColor.whiteColor.setFill;
+    $.NSRectFill($.NSMakeRect(0, 0, w, h));
+    $.CGContextScaleCTM(context.CGContext, scale, scale);
+    page.drawWithBoxToContext($.kPDFDisplayBoxCropBox, context.CGContext);
+    $.NSGraphicsContext.restoreGraphicsState;
+    const props = $.NSDictionary.dictionaryWithObjectForKey($.NSNumber.numberWithDouble(0.7), $.NSImageCompressionFactor);
+    if (rep.representationUsingTypeProperties($.NSBitmapImageFileTypeJPEG, props).writeToFileAtomically(argv[i + 2], true)) made++;
+  }
+  return String(made);
+}

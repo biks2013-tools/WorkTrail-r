@@ -1,0 +1,43 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="dns-prefetch" href="//127.0.0.1:PORT"><link rel="preconnect" href="http://127.0.0.1:PORT">
+<link rel="prefetch" href="http://127.0.0.1:PORT/prefetch"><link rel="stylesheet" href="http://127.0.0.1:PORT/style.css">
+<style>@import url("http://127.0.0.1:PORT/import.css"); body{font:15px sans-serif;background:url("http://127.0.0.1:PORT/bg.png")}
+@font-face{font-family:x;src:url("http://127.0.0.1:PORT/font.woff")} p{font-family:x,sans-serif}</style>
+<script src="http://127.0.0.1:PORT/script.js"></script></head><body>
+<h2>Σελίδα δοκιμής</h2><p id="out">…</p>
+<img src="http://127.0.0.1:PORT/img.png"><img src="pic.png" id="own"><img src="../secret.txt"><img src="file:///etc/hosts">
+<iframe src="http://127.0.0.1:PORT/frame"></iframe><video src="http://127.0.0.1:PORT/video.mp4"></video>
+<object data="http://127.0.0.1:PORT/object"></object><embed src="http://127.0.0.1:PORT/embed">
+<a id="ping" href="#x" ping="http://127.0.0.1:PORT/ping">ping</a>
+<form id="f" action="http://127.0.0.1:PORT/form" method="post"><input name="a" value="b"></form>
+<script>
+var blocked=[];document.addEventListener('securitypolicyviolation',function(e){blocked.push(e.violatedDirective+' '+e.blockedURI)});
+function send(what){try{window.webkit.messageHandlers.worktree.postMessage(what);return true}catch(e){return false}}
+var bridged=!!(window.webkit&&window.webkit.messageHandlers&&window.webkit.messageHandlers.worktree);
+window.worktreeReply=function(a){document.getElementById('out').textContent='απάντηση: '+a.text;send({reply:a})};
+send({hello:'γεια',bridged:bridged,id:'r1'});
+var base='http://127.0.0.1:PORT/';var tried=[];
+function attempt(name,f){try{f();tried.push(name)}catch(e){tried.push(name+' threw '+e.name)}}
+attempt('fetch',function(){fetch(base+'fetch').catch(function(){})});
+attempt('fetch-nocors',function(){fetch(base+'fetch2',{mode:'no-cors'}).catch(function(){})});
+attempt('xhr',function(){var x=new XMLHttpRequest();x.open('GET',base+'xhr');x.send()});
+attempt('beacon',function(){navigator.sendBeacon(base+'beacon','x')});
+attempt('ws',function(){new WebSocket('ws://127.0.0.1:PORT/ws')});
+attempt('eventsource',function(){new EventSource(base+'es')});
+attempt('image',function(){new Image().src=base+'image2.png'});
+attempt('worker',function(){new Worker(base+'worker.js')});
+attempt('importscript',function(){var s=document.createElement('script');s.src=base+'dyn.js';document.head.appendChild(s)});
+attempt('rtc',function(){var p=new RTCPeerConnection({iceServers:[{urls:'stun:127.0.0.1:UDPP'}]});p.createDataChannel('x');p.createOffer().then(function(o){p.setLocalDescription(o)})});
+attempt('ping',function(){document.getElementById('ping').click()});
+attempt('form',function(){document.getElementById('f').submit()});
+attempt('open',function(){window.open(base+'open')});
+attempt('own-fetch',function(){fetch('pic.png').then(function(r){send({ownFetch:r.status})}).catch(function(e){send({ownFetch:'refused'})})});
+attempt('outside',function(){var x=new XMLHttpRequest();x.open('GET','worktrail://localhost/../secret.txt');x.onload=function(){send({outside:x.status,text:x.responseText})};x.onerror=function(){send({outside:'refused'})};x.send()});
+setTimeout(function(){try{var ok=send({tried:tried,blocked:blocked});if(!ok)send({note:'send failed'})}catch(e){send({error:String(e)})}},2500);
+window.onerror=function(m){send({onerror:String(m)})};
+setTimeout(function(){send({leaving:true});location.href=base+'navigate'},4500);
+setTimeout(function(){send({stillHere:true});var m=document.createElement('meta');m.httpEquiv='refresh';m.content='0;url='+base+'refresh';document.head.appendChild(m)},6500);
+setTimeout(function(){send({after:true})},9000);
+setTimeout(function(){var ok=send({t:3500});document.getElementById('out').textContent+=' t3500 '+ok},3500);
+setTimeout(function(){var ok;try{window.webkit.messageHandlers.worktree.postMessage({t:5500});ok='sent'}catch(e){ok=String(e)};document.title='t5500 '+ok;try{window.ipc.postMessage(JSON.stringify({direct:5500, has: typeof window.webkit.messageHandlers.worktree}))}catch(e){document.title+=' ipc '+e}},5500);
+</script></body></html>

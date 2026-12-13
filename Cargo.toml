@@ -1,0 +1,35 @@
+[workspace]
+resolver = "3"
+members = ["crates/worktrail-contract", "crates/worktrail-office", "crates/worktrail-core", "crates/worktrail-platform", "crates/worktrail", "crates/worktrail-view"]
+# The GPUI application is a workspace of its own (apps/gpui): its 890 crates stay out of this lock, so that the
+# command line is built and audited on its own 128.
+exclude = ["apps"]
+
+[workspace.package]
+# The version of Worktree that is reproduced (docs/design/project-design.md, section 1).
+version = "0.4.0"
+edition = "2024"
+publish = false
+
+[workspace.dependencies]
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = { version = "1.0.157", features = ["preserve_order", "float_roundtrip"] }
+unicode-normalization = "0.1.26"
+icu_collator = "2.4.1"
+getrandom = "0.4.4"
+jiff = "1.1.1"
+miniz_oxide = "0.9.1"
+regex = "1.13.2"
+unicode-segmentation = "1.14.0"
+libc = "0.2.191"
+# The web (web search, web read): vetted 2026-12-12, see Issues - Pending Items.md.
+url = "2.5.9"
+encoding_rs = "0.8.44"
+ureq = { version = "3.6.0", default-features = false, features = ["rustls"] }
+flate2 = "1.1.11"
+brotli-decompressor = "6.4.2"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = true

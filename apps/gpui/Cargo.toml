@@ -1,0 +1,42 @@
+# The GPUI application (plan 001, phase 7). A workspace of its own: see the note in ../../Cargo.toml.
+[workspace]
+
+[package]
+name = "worktrail-gpui"
+version = "0.4.0"
+edition = "2024"
+publish = false
+
+[lib]
+path = "src/lib.rs"
+
+[[bin]]
+name = "worktrail-app"
+path = "src/main.rs"
+
+[dependencies]
+worktrail = { path = "../../crates/worktrail" }
+worktrail-view = { path = "../../crates/worktrail-view" }
+# Vetted 2026-12-12 (Issues - Pending Items.md, "Dependency vetting log"). Pinned exactly: GPUI is before 1.0.
+gpui-kit = "=0.13.0"
+gpui-webview = "=0.13.0"
+wry = "0.57.4"
+serde_json = { version = "1.0.157", features = ["preserve_order"] }
+jiff = "1.1.1"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+# Already in the build through wry (same versions): WebKit's content rule list and the switch that turns WebRTC off.
+objc2 = "0.6.5"
+objc2-foundation = "0.3.2"
+objc2-web-kit = { version = "0.3.2", features = ["WKContentRuleListStore", "WKContentRuleList", "WKUserContentController", "block2"] }
+block2 = "0.6.2"
+
+[dev-dependencies]
+gpui-kit = { version = "=0.13.0", features = ["test-support"] }
+
+# GPUI's tree is large: without debug information for it the build folder is a third of the size.
+[profile.dev]
+debug = "line-tables-only"
+
+[profile.dev.package."*"]
+debug = false

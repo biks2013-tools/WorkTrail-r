@@ -1,0 +1,11 @@
+loaded, guards in place
+page says: {"hello":"γεια","bridged":true,"id":"r1"}
+page says: {"ownFetch":"refused"}
+page says: {"outside":"refused"}
+page says: {"tried":["fetch","fetch-nocors","xhr","beacon","ws threw SecurityError","eventsource threw SecurityError","image","worker","importscript","rtc threw TypeError","ping","form","open","own-fetch","outside"],"blocked":["style-src-elem http://127.0.0.1:62630/style.css","style-src-elem http://127.0.0.1:6
+page says: {"t":3500}
+page says: {"leaving":true}
+page says: {"t":5500}
+page says: {"direct":5500,"has":"object"}
+page says: {"stillHere":true}
+END

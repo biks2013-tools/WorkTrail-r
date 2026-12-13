@@ -1,0 +1,223 @@
+{
+  "upstream": "../worktree",
+  "version": "0.4.0",
+  "commit": "4c842c05c25f5a7e4eeafacd061aa0f3ce0c6e3b",
+  "taken": "2026-12-12",
+  "note": "The files were read from the working folder, which held uncommitted changes on top of the commit (listed in uncommitted). A file whose hash has moved since has changes that are not ported.",
+  "uncommitted": [
+    "CLAUDE.md",
+    "\"Issues - Pending Items.md\"",
+    "app/Sources/WorktreeKit/Models.swift",
+    "app/Sources/worktree-app/AppModel.swift",
+    "app/Sources/worktree-app/VersionChangesView.swift",
+    "app/Tests/WorktreeKitTests/WorktreeKitTests.swift",
+    "docs/design/project-design.md",
+    "docs/design/project-functions.md",
+    "docs/tools/worktree.md",
+    "registers/other-cases.md",
+    "registers/prompt-log.md",
+    "registers/requirements.md",
+    "skills/worktree/SKILL.md",
+    "src/main.ts",
+    "src/versionChanges.ts",
+    "test/cli.test.ts"
+  ],
+  "files": {
+    "agent/src/agent.ts": {
+      "sha256": "817f4fafa3fb16a38e04812a88083b704e6d37a2a763f489d7ad2edf8537b3fe",
+      "ported": "no"
+    },
+    "agent/src/cli.ts": {
+      "sha256": "542d49ba8cd2fb4e5b5ed0933c84da04cb259930340994d9570097dbd0285d5b",
+      "ported": "no"
+    },
+    "agent/src/content.ts": {
+      "sha256": "d7f6a5da1a3ccc6660d2d673e3f5275aa0fc06b43b9eb19e77a7e05565bdceea",
+      "ported": "no"
+    },
+    "agent/src/extension.ts": {
+      "sha256": "4f91bce77634e99e5e879c1f644bcb1a48b82c9dcc83f75aa37e520d047a4248",
+      "ported": "no"
+    },
+    "agent/src/lib/ooxml-read.ts": {
+      "sha256": "bab9c80ec145f16bc9c9308a0c130e401105815d2860f25a5695cefc2245ddf3",
+      "ported": "no"
+    },
+    "agent/src/lib/zip.ts": {
+      "sha256": "d4b01cadb209ed074b2472dd205ee7c6e745dc5e71118d66cbadd91dc67dd0c3",
+      "ported": "no"
+    },
+    "agent/src/main.ts": {
+      "sha256": "74565f6809460855387b6642e679508eedbf52ad00775cc7618b25c1b8be119d",
+      "ported": "no"
+    },
+    "agent/src/providers.ts": {
+      "sha256": "29a482b12755f1929f2d9d0c7e1f99868f9a98666e38abc669c7cd1d3565b1ba",
+      "ported": "no"
+    },
+    "src/annotations.ts": {
+      "sha256": "580295b5f9b6ffaf244619aa66cbe2aa4665ea72142fa48bf2002690383b19a6",
+      "ported": "whole"
+    },
+    "src/archives.ts": {
+      "sha256": "ebd19c850ea755306d74653bf5bc27d9d1b6f8d4a475cb1f418e7425e8e08060",
+      "ported": "whole"
+    },
+    "src/attachmentReview.ts": {
+      "sha256": "8b92c713488d5acca7ac17bda38c23e83a26de6bbd74afd3e0c8eb30a6b1e341",
+      "ported": "whole"
+    },
+    "src/bringIn.ts": {
+      "sha256": "ccf4e316742344daeed71faf43222d2825851862c9d11a0490aaf17a769101ed",
+      "ported": "whole"
+    },
+    "src/config.ts": {
+      "sha256": "dd13681ba01e63d2edb7114b5758a8bfd97b220f5d848adfe80ba296547fb597",
+      "ported": "whole"
+    },
+    "src/content.ts": {
+      "sha256": "ea92376d74bca6bec585979a374efdba14c5f58e84f34303a546d2ab07d3d3d7",
+      "ported": "whole"
+    },
+    "src/decks.ts": {
+      "sha256": "8bbe66a2f84df854a6537ee2608e7a25b096d6ada033c1baacafcb7bdb88ad16",
+      "ported": "no"
+    },
+    "src/disclaimers.ts": {
+      "sha256": "77554fa77153f9e7f6046cee0ed40e52e4e3360e21aa471744043a34ec930269",
+      "ported": "whole"
+    },
+    "src/documents.ts": {
+      "sha256": "8b90e43c01de0e6ace5fc67655f3836aabe47bb602612317d34c797e0cd67330",
+      "ported": "whole"
+    },
+    "src/emails.ts": {
+      "sha256": "a3eb3af34dad717c695b337ef403044bf5a6357fe98c7632afa15d06d4bb19a1",
+      "ported": "whole but emailWebLink, brokenEmailDirs, missingAttachmentFiles"
+    },
+    "src/errors.ts": {
+      "sha256": "b99668d70a156125f1d1ccb3832b8b56e89b892e6f2015fbd5874b183786b93d",
+      "ported": "whole"
+    },
+    "src/files.ts": {
+      "sha256": "61da093dedb50812bc2612041c4e511d53e2812f05e31cd5b96d77654ddbbba4",
+      "ported": "whole"
+    },
+    "src/lib/office-diagram.ts": {
+      "sha256": "099f9f7d75062a8cd0c1b9d01c307812c285a406c5248551a1026d4e87db1244",
+      "ported": "whole (in worktrail-office)"
+    },
+    "src/lib/ooxml-read.ts": {
+      "sha256": "bab9c80ec145f16bc9c9308a0c130e401105815d2860f25a5695cefc2245ddf3",
+      "ported": "whole (in worktrail-office)"
+    },
+    "src/lib/ooxml-write.ts": {
+      "sha256": "537763931a976b70a829b4c1a292c34e6f959ec00e9c6ddc1b7364198d18be2a",
+      "ported": "whole (in worktrail-office)"
+    },
+    "src/lib/picture.ts": {
+      "sha256": "4e3b60242e0f038b40201051d4afe8296c66d20f961e83491a8d87cf3f7f9e60",
+      "ported": "whole (in worktrail-office)"
+    },
+    "src/lib/zip.ts": {
+      "sha256": "18249fb599aad9981430a25f820ecec43256b820bd163054fe1409b1588b1fac",
+      "ported": "whole (in worktrail-office)"
+    },
+    "src/lineage.ts": {
+      "sha256": "e930848e5aba4c8f3e40531387e77d9a60e4b9a23590d97d0c4c3a9f4b76ed95",
+      "ported": "squeeze, words, changes only"
+    },
+    "src/mailFolders.ts": {
+      "sha256": "edef3318dec5c4a7cbe0e644f99c41682df33ce6798c1e7d76c46d5da2bc83a3",
+      "ported": "whole"
+    },
+    "src/mailboxFolder.ts": {
+      "sha256": "2fc74d8c738d3676f37e1462c4eeb6e7bdfc5be756cb46f662002838c060abdc",
+      "ported": "whole"
+    },
+    "src/main.ts": {
+      "sha256": "ffea596beffaacdfcb2d5011935c0299e84611401db22150c165378a13290654",
+      "ported": "the frame (arguments, help, commands, output) and the handlers of all 162 commands"
+    },
+    "src/meetings.ts": {
+      "sha256": "18fe603f9323e8e138bb5cc0910c2ae59eee8530332aae8bbca6cf57cfe4c051",
+      "ported": "linkFiles, readLinks, countLinks"
+    },
+    "src/outgoing.ts": {
+      "sha256": "0a5000e63909a5f8eecbd3f404b11ef00e569f6b42d0f8333c7d87bf6711d487",
+      "ported": "whole"
+    },
+    "src/pagePictures.ts": {
+      "sha256": "ed6e8aa26b8b597e9a448a6a7a395688f4aa39fcbdbe80b50cbfaa512000e741",
+      "ported": "whole but savePictures (of deck shots); the drawing is the Pdf port's"
+    },
+    "src/pageText.ts": {
+      "sha256": "262f9e0a25edbc7ae2dec38afe43e9a23650f58658cc9af930395f7dacda3626",
+      "ported": "whole; the reading of PDFs is the Pdf port's"
+    },
+    "src/pictures.ts": {
+      "sha256": "90d3e71aca7fcfc08acc784549bc96b50bb9485fd7f2fa66dbdc9f2fb0f3e741",
+      "ported": "whole; the drawing of an SVG is the Svg port's"
+    },
+    "src/prompts.ts": {
+      "sha256": "9d1b33a3a2e9d41be1ab66e9b978dc92fb0f18cf91bf7b91cf62d98f23d5be11",
+      "ported": "no"
+    },
+    "src/render.ts": {
+      "sha256": "9f5cc91e522fc12843a5fe703c3980e731d6999834d703be7f5f07b2ad6d2e03",
+      "ported": "whole; LibreOffice is the Renderer port's"
+    },
+    "src/search.ts": {
+      "sha256": "48f1157bce533ff9976d527fdae20e33acba2a5e5b45392ceb1b81f58c737329",
+      "ported": "no"
+    },
+    "src/settings.ts": {
+      "sha256": "e0f4632cdeb44844f33a13d3ebfc9ba0a91b1161b0cb7c3d989928680c2ee984",
+      "ported": "no"
+    },
+    "src/skills.ts": {
+      "sha256": "f9bdbf7719c25c21569c48227fc80dc268b7fbd825338bc853cb5513c21b7d89",
+      "ported": "no"
+    },
+    "src/store.ts": {
+      "sha256": "fd3dcde5666045e64295a116189181212acb833a72d191de488949e7ab4ed810",
+      "ported": "whole"
+    },
+    "src/story.ts": {
+      "sha256": "050e16f96b88b78fbf9282761040d90ba6866fbc5609657b6c6bbde19b8725ee",
+      "ported": "no"
+    },
+    "src/storyPage.ts": {
+      "sha256": "907fd172f62c1cf60771bb7dcf30420ff07668c3a165d64c9426685456fd0d00",
+      "ported": "no"
+    },
+    "src/trash.ts": {
+      "sha256": "4b6fdf0a09dc6ab87d1b1384e073821fbec49f5c5714cee697cea2eb6f333921",
+      "ported": "whole"
+    },
+    "src/versionChanges.ts": {
+      "sha256": "d455d91223357cc2d4f9fcfaa9d7303919d179f306b874f4be82b00cd67f1a6f",
+      "ported": "whole"
+    },
+    "src/web.ts": {
+      "sha256": "9453a58e49552ae892b7c7981a68a6472261ae63889818ea245db5e6ec8ab192",
+      "ported": "no"
+    },
+    "src/work.ts": {
+      "sha256": "62ba81077694ce98ecc6caea8ee173dbb78bc6588c2aff895a0ffee549119e07",
+      "ported": "whole"
+    },
+    "src/workstreamPage.ts": {
+      "sha256": "68a4aba23c2de158683e86317c66c2ded6a88ffda34c27c09a803c7c5152ab5b",
+      "ported": "no"
+    },
+    "src/workstreams.ts": {
+      "sha256": "415ab970d56f7769d0fa7a7ab47fa901ff408871c86f04743369b60ffb874287",
+      "ported": "pageTitle only (in lineage)"
+    },
+    "test/cli.test.ts": {
+      "sha256": "c1429fccfdda9fa19a08cfd2f4fafe99f45258eec94eca86dd5a37dede2a1240",
+      "ported": "no"
+    }
+  }
+}

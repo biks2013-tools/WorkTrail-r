@@ -1,0 +1,13 @@
+[package]
+name = "worktrail-office"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+miniz_oxide.workspace = true
+regex.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+miniz_oxide.workspace = true

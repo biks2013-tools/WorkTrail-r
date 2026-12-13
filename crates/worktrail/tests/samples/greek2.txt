@@ -1,0 +1,18 @@
+Τριμηνιαία αναφορά ΕΣΟΔΩΝ και ΚΟΣΤΟΥΣ
+
+Τα έσοδα αυξήθηκαν κατά 7% και τα κόστη μειώθηκαν σε όλες τις ΜΟΝΑΔΕΣ της τράπεζας.
+Second line in English with numbers 1.234,56 and signs + - = and the euro sign €.
+Η ΟΜΑΔΑ ΕΡΓΑΣΙΑΣ συναντήθηκε πέντε φορές και συμφώνησε στους βασικούς ΣΤΟΧΟΥΣ του έργου.
+Οι επόμενες ενέργειες αφορούν το προσωπικό, τον χρόνο και τον προϋπολογισμό του τριμήνου.
+A longer paragraph follows so that the page holds text enough to be compared with another page.
+
+Νέα σελίδα: ΠΡΟΣΩΠΙΚΟ
+
+Δύο νέες προσλήψεις εγκρίθηκαν και μία θέση παραμένει ανοιχτή στην ομάδα ανάπτυξης λογισμικού.
+The team grows by two people in the next quarter and keeps one open position for a developer.
+
+Δεύτερη σελίδα: ΚΙΝΔΥΝΟΙ
+
+Κίνδυνοι και ανοιχτά θέματα: προσωπικό, χρόνος, προϋπολογισμός, προμηθευτές και συμβάσεις.
+Ο ΠΡΟΪΣΤΑΜΕΝΟΣ της μονάδας θα ενημερώσει την επιτροπή πριν από το τέλος του μήνα.
+Nothing else is open at this time; the next review is planned for the following quarter.
