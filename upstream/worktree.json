@@ -2,6 +2,8 @@
   "upstream": "../worktree",
   "version": "0.4.0",
   "commit": "4c842c05c25f5a7e4eeafacd061aa0f3ce0c6e3b",
+  "tag": "worktrail-r-base",
+  "tag_note": "Annotated tag in ../worktree on this commit (made 2026-12-14): the start of the review of upstream changes to bring in. The uncommitted changes the port also read are not in it; compare the hashes below.",
   "taken": "2026-12-12",
   "note": "The files were read from the working folder, which held uncommitted changes on top of the commit (listed in uncommitted). A file whose hash has moved since has changes that are not ported.",
   "uncommitted": [

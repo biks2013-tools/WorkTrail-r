@@ -2,6 +2,15 @@
 
 ## Pending
 
+- 2026-12-14 — Worktree's changes since the port (P-280, WP-005). The tag `worktrail-r-base` in `../worktree` marks
+  the commit WorkTrail-r was built from (`4c842c0`); review from it with `git -C ../worktree log worktrail-r-base..`
+  and `git -C ../worktree diff worktrail-r-base`. The port also read uncommitted changes on top of that commit, which
+  the tag does not hold: `upstream/worktree.json` keeps the hash of every ported TypeScript file as read. On
+  2026-12-14 five differ from it (`src/documents.ts`, `src/main.ts`, `src/settings.ts`, `src/store.ts`,
+  `test/cli.test.ts`), and `src/groups.ts` and `app/Sources/WorktreeKit/LogicalFolders.swift` are new and
+  uncommitted. The Swift app's files that the GPUI app and `worktrail-view` were ported from have no hashes there,
+  so their changes since are seen only in the diff against the tag (several are modified and uncommitted now).
+
 1. **Decisions A3, A5 and A6 go ahead on the proposals, not on a decision** (`docs/design/project-design.md`,
    section 12): Windows on GPUI, the set of dependencies, `runtime_shaders` on this machine. A1, A2 and A4 were
    decided on 2026-12-12.
@@ -279,6 +288,30 @@ warnings, item 61).
 Not in any manifest: `gpui` 0.3.0 and `gpui_platform` 0.3.0, built once in a scratch folder (spike, removed).
 
 ## Completed
+
+- 2026-12-14 — REQ-234: the Project Explorer is put away and brought back by a button too, not only by ⌘B and
+  View ▸ Show / Hide Project Explorer. The button is the lists' chevron, on the Project Explorer's line (only while a
+  node is shown: with none the explorer is always drawn), and while it is away a 22-pt strip at the left holds the
+  button that brings it back. The three do one thing, `Shell::toggle_explorer` (kept as `view.explorer.hidden`);
+  the chevron's look is one function for the lists and the explorer (`fold_button` in `apps/gpui/src/shell.rs`).
+  Test `smalls::the_project_explorer_is_put_away_and_brought_back_by_its_button`; window tests 110 pass.
+
+- 2026-12-14 — REQ-233: the fold of a list sits on the splitter line while the list is shown (centred on it, drawn
+  after the splitter with `deferred` so that the line does not cross it and its left half takes the click), and to
+  the left of the line while the list is closed (the strip lost its own line: the viewer's is the splitter's).
+  `apps/gpui/src/shell.rs` › `Shell::beside_list`; the room left for it beside the list is `FOLD_ROOM` (18).
+  Seen in the isolated run; window tests 109 pass.
+
+- 2026-12-14 — BUG-072 (the buttons that close the lists of Files, Documents and Emails were missing): the GPUI app
+  had only a "Hide List" word in the header of what is shown beside the list, so with nothing chosen there was no
+  button, and a list closed while its item was then closed could not be brought back. Upstream's fold
+  (`SplitMemory.swift` › `SplitPanes.fold`) is now drawn in the split itself (`apps/gpui/src/shell.rs` ›
+  `Shell::beside_list`): a chevron at the top of the divider, and a 22-pt strip with it while the list is closed.
+  The list opened again kept the resizable panel's old size and came back at its least width (BUG-073): the split is
+  named apart while closed, so it starts over from the kept width. Tests: `smalls::the_list_can_be_closed_and_opened_with_nothing_shown_beside_it`
+  (new) and the two older ones with the button's new labels. The width after opening again is checked only in a
+  live run: the test window kept it even without the fix. The icons themselves were not missing: a build made by
+  `cargo test` and one by `cargo build` both draw them.
 
 - 2026-12-12 — Item 4 (text in the GPUI spike was not seen): Greek text is drawn and typed in a `gpui-kit` window
   (plan 001, phase 7, first check; macOS). What is left of it is items 60 and 65.

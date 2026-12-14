@@ -22,6 +22,34 @@ use std::sync::atomic::{AtomicBool, Ordering};
 use std::time::Duration;
 use worktrail_view::desk::Desk;
 use crate::forms::Local;
+
+/// The button that closes a pane or opens it again (upstream's `SplitPanes.fold`): a small chevron in a rounded frame,
+/// pointing to where the pane goes or comes from.
+fn fold_button(id: &'static str, said: &'static str, closed: bool, on_click: impl Fn(&ClickEvent, &mut Window, &mut App) + 'static, cx: &App) -> AnyElement {
+    let theme = cx.theme();
+    div()
+        .id(id)
+        .on_click(on_click)
+        .test_support()
+        .aria_label(said)
+        .w(px(16.))
+        .h(px(22.))
+        .flex()
+        .items_center()
+        .justify_center()
+        .rounded(px(5.))
+        .border_1()
+        .border_color(theme.border)
+        .bg(theme.background)
+        .text_color(theme.muted_foreground)
+        .cursor_pointer()
+        .tooltip(move |window, cx| gpui_kit::component::tooltip::Tooltip::new(said).build(window, cx))
+        .child(crate::icons::icon(if closed { IconName::ChevronRight } else { IconName::ChevronLeft }).xsmall())
+        .into_any_element()
+}
+
+/// The room left at the left of what is beside a list for the button that closes the list (`Shell::beside_list`).
+pub(crate) const FOLD_ROOM: f32 = 18.;
 use worktrail_view::explorer::{VisibleRow, all_nodes};
 use worktrail_view::format::{self, FormatLocale};
 use worktrail_view::email_text::{EmailLinks, EmailMeeting};
@@ -944,11 +972,7 @@ impl Shell {
             Op::OpenInCmux => node("cmux", self, cx),
             Op::ShowInFinder => node("finder", self, cx),
             Op::ProjectSettings => node("settings", self, cx),
-            Op::ToggleSidebar => {
-                self.explorer_hidden = !self.explorer_hidden;
-                let _ = worktrail_view::memory::ViewMemory::new(cx.global::<crate::keys::Keys>().store.clone()).save_flag(self.explorer_hidden, EXPLORER_HIDDEN_KEY);
-                cx.notify();
-            }
+            Op::ToggleSidebar => self.toggle_explorer(cx),
             Op::OpenTree => self.choose_root(cx),
             Op::AddExistingFolders => self.run(|model| model.set_sheet(Some(ActiveSheet::Adopt))),
             Op::AddFoldersInside => {
@@ -2284,6 +2308,44 @@ impl Shell {
         paragraph.into_any_element()
     }
 
+    /// What is beside the list, with the button that closes the list or opens it again (upstream's `SplitPanes.fold`):
+    /// a chevron at the top of the divider whether or not something is shown, and with the list closed a narrow strip
+    /// holding it, so that the list can always be brought back.
+    /// Puts the Project Explorer away or brings it back (its hot key, View ▸ Show / Hide Project Explorer, and its
+    /// button); that it is away is kept.
+    fn toggle_explorer(&mut self, cx: &mut Context<Self>) {
+        self.explorer_hidden = !self.explorer_hidden;
+        let _ = worktrail_view::memory::ViewMemory::new(cx.global::<crate::keys::Keys>().store.clone()).save_flag(self.explorer_hidden, EXPLORER_HIDDEN_KEY);
+        cx.notify();
+    }
+
+    fn beside_list(&self, viewer: AnyElement, collapsible: bool, closed: bool, cx: &mut Context<Self>) -> AnyElement {
+        if !collapsible {
+            return viewer;
+        }
+        let fold = fold_button(
+            "list-toggle",
+            if closed { "Show the list" } else { "Hide the list" },
+            closed,
+            cx.listener(|this, _, _, cx| {
+                let _ = this.split().toggle_closed(&cx.global::<crate::keys::Keys>().store());
+                cx.notify();
+            }),
+            cx,
+        );
+        if closed {
+            h_flex()
+                .size_full()
+                .child(v_flex().w(px(22.)).h_full().flex_none().items_center().pt(px(4.)).child(fold))
+                .child(div().flex_1().min_w_0().h_full().child(viewer))
+                .into_any_element()
+        } else {
+            // Centred on the splitter line: half over the list, half over what is beside it.
+            // Painted after the splitter, which would otherwise draw its line over it and take its clicks.
+            div().relative().size_full().child(viewer).child(deferred(div().absolute().top(px(4.)).left(px(-8.)).child(fold)).with_priority(1)).into_any_element()
+        }
+    }
+
     fn viewer(&mut self, window: &mut Window, cx: &mut Context<Self>) -> Option<AnyElement> {
         let theme = cx.theme().clone();
         let shown = self.shown.clone()?;
@@ -2377,13 +2439,7 @@ impl Shell {
                 .border_l_1()
                 .border_color(theme.border)
                 .child(
-                    h_flex().h(px(30.)).px_3().gap_2().border_b_1().border_color(theme.border).child(div().id("shown-title").test_support().aria_label(title.clone()).flex_1().min_w_0().truncate().font_weight(FontWeight::SEMIBOLD).child(title)).child(div().id("page-in-view").test_support().aria_label(page.clone()).text_xs().text_color(theme.muted_foreground).child(page)).child(
-                        Button::new("list-toggle").ghost().small().label(if self.split().shows_closed(&cx.global::<crate::keys::Keys>().store()) { "Show List" } else { "Hide List" }).on_click(cx.listener(|this, _, _, cx| {
-                            let _ = this.split().toggle_closed(&cx.global::<crate::keys::Keys>().store());
-                            cx.notify();
-                        })),
-                    )
-                    .child(
+                    h_flex().h(px(30.)).pl(px(FOLD_ROOM)).pr_3().gap_2().border_b_1().border_color(theme.border).child(div().id("shown-title").test_support().aria_label(title.clone()).flex_1().min_w_0().truncate().font_weight(FontWeight::SEMIBOLD).child(title)).child(div().id("page-in-view").test_support().aria_label(page.clone()).text_xs().text_color(theme.muted_foreground).child(page)).child(
                         Button::new("close-shown").icon(gpui_kit::assets::IconName::Close).ghost().small().label("Close").on_click(cx.listener(|this, _, _, cx| {
                             this.shown = None;
                             if this.view.story_email.is_some() {
@@ -2647,9 +2703,10 @@ impl Render for Shell {
                                         .min_h_0()
                                         .size_full()
                                         .child(
-                                            h_resizable(SharedString::from(format!("split-{}", self.view.tab.id())))
+                                            // Named apart while the list is closed: opened again, the split starts over from the kept width.
+                                            h_resizable(SharedString::from(format!("split-{}{}", self.view.tab.id(), if closed { "-closed" } else { "" })))
                                                 .child(resizable_panel().size(px(width as f32)).size_range(px(split.min_left as f32)..px(1200.)).visible(!closed).child(list))
-                                                .child(resizable_panel().size_range(px(split.min_right as f32)..px(4000.)).child(viewer))
+                                                .child(resizable_panel().size_range(px(split.min_right as f32)..px(4000.)).child(self.beside_list(viewer, split.collapsible, closed, cx)))
                                                 .on_resize(move |state, _, cx| {
                                                     if let Some(width) = state.read(cx).sizes().first() {
                                                         let _ = kept.save_width(&cx.global::<crate::keys::Keys>().store(), f64::from(f32::from(*width)));
@@ -2668,16 +2725,37 @@ impl Render for Shell {
                     .items_start()
                     .when(!away, |row| {
                         // Its right edge is dragged: 240 … 460 wide, kept in the preferences (the Swift app's sidebar).
+                        // With a node shown, the button that puts it away sits on its line (as a list's does).
+                        let fold = self.view.selection.is_some().then(|| {
+                            fold_button("explorer-toggle", "Hide the Project Explorer", false, cx.listener(|this, _, _, cx| this.toggle_explorer(cx)), cx)
+                        });
                         row.child(self.explorer(cx)).child(
                             div()
                                 .id("explorer-edge")
                                 .test_support()
                                 .aria_label("The edge of the Project Explorer")
+                                .relative()
                                 .w(px(4.))
                                 .h_full()
                                 .flex_none()
                                 .cursor_col_resize()
-                                .on_drag(ExplorerEdge, |edge, _, _, cx| cx.new(|_| edge.clone())),
+                                .on_drag(ExplorerEdge, |edge, _, _, cx| cx.new(|_| edge.clone()))
+                                .when_some(fold, |edge, fold| edge.child(deferred(div().absolute().top(px(4.)).left(px(-8.)).child(fold)).with_priority(1))),
+                        )
+                    })
+                    .when(away, |row| {
+                        // Put away: a narrow strip, left of the line, with the button that brings it back.
+                        row.child(
+                            v_flex()
+                                .w(px(22.))
+                                .h_full()
+                                .flex_none()
+                                .items_center()
+                                .pt(px(4.))
+                                .border_r_1()
+                                .border_color(theme.border)
+                                .bg(theme.sidebar)
+                                .child(fold_button("explorer-toggle", "Show the Project Explorer", true, cx.listener(|this, _, _, cx| this.toggle_explorer(cx)), cx)),
                         )
                     })
                     .on_drag_move(cx.listener(|this, event: &DragMoveEvent<ExplorerEdge>, _, cx| {

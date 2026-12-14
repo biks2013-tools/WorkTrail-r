@@ -611,7 +611,7 @@ impl Shell {
     pub(crate) fn pane_empty(&self, cx: &mut Context<Self>) -> Option<AnyElement> {
         let theme = cx.theme().clone();
         let chosen = self.lists.chosen.len();
-        let pane = v_flex().id("pane-empty").flex_1().min_w_0().h_full().border_l_1().border_color(theme.border).p_4().gap_2();
+        let pane = v_flex().id("pane-empty").flex_1().min_w_0().h_full().border_l_1().border_color(theme.border).p_4().pl(px(crate::shell::FOLD_ROOM)).gap_2();
         let said = |text: String| div().id("pane-said").test_support().aria_label(text.clone()).text_color(theme.muted_foreground).child(text);
         match self.view.tab {
             DetailTab::Files if self.view.files.is_empty() => None,

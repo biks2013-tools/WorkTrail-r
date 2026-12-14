@@ -44,7 +44,7 @@ Hot-key action names are the `ShortcutAction` cases (`WorktreeKit/Shortcuts.swif
 | W-14 | Toolbar "Open Elsewhere" ▸ Show in Finder (menu disabled during search results or with no node shown) | WorktreeApp.swift › `RootView.toolbar` | `model.showInFinder(detail.folder)` | tested (the Node menu's command; the header's menu sends the same); the menu is not disabled during search results |
 | W-15 | Toolbar search field "Search the tree": Return runs the search | WorktreeApp.swift › `RootView.toolbar` | `model.runSearch()` | tested (the field in the Project Explorer, as decided: OTH-099) |
 | W-16 | Search field clear button (x); emptying the text drops the results | WorktreeApp.swift › `RootView.toolbar`, `.onChange(searchText)` | `model.searchText = ""`, `model.hits = nil` | tested ("Clear" beside the count; emptying the field drops what was found) |
-| W-17 | View ▸ Show / Hide Project Explorer (replaces system item) | WorktreeApp.swift › `WorktreeCommands` | hot key `.toggleSidebar`; AppKit `toggleSidebar` | seen, tested (⌘B puts the Project Explorer away and brings it back; kept in the preferences) |
+| W-17 | View ▸ Show / Hide Project Explorer (replaces system item) | WorktreeApp.swift › `WorktreeCommands` | hot key `.toggleSidebar`; AppKit `toggleSidebar` | seen, tested (⌘B puts the Project Explorer away and brings it back; kept in the preferences) · 2026-12-14 (REQ-234): also a button on the Project Explorer's line (the chevron the lists have), only while a node is shown, and put away a 22-pt strip with the button that brings it back; the button, the hot key and the menu do the same thing (`Shell::toggle_explorer`) |
 | W-18 | View ▸ Search the Tree (puts the cursor in the search field) | WorktreeApp.swift › `WorktreeCommands` | hot key `.search`; `model.searchFocusRequests += 1` | tested (the hot key) |
 | W-19 | File ▸ New Window | WorktreeApp.swift › `WorktreeCommands` | hot key `.newWindow`; `Desk.nextWindow()` | tested (the menu's command opens a window) |
 | W-20 | File ▸ Open “<node>” in a New Window | WorktreeApp.swift › `WorktreeCommands` | hot key `.openInNewWindow`; `Desk.window(on:)` | tested (the title names the node; disabled with none chosen) |
@@ -228,7 +228,7 @@ Hot-key action names are the `ShortcutAction` cases (`WorktreeKit/Shortcuts.swif
 
 | # | Screen or action | Swift source | Model call | GPUI app |
 |---|---|---|---|---|
-| DO-01 | Split: list left (ideal 280, min 200, collapsible) / document right (min 320) | NodeDetailView.swift › `DocumentsTab.body` (`SplitPanes "split.documents"`) | drawing only | tested (the list beside the document, its edge dragged: ideal 280, at least 200 and 320; closed and opened; kept apart from the other tabs) |
+| DO-01 | Split: list left (ideal 280, min 200, collapsible) / document right (min 320) | NodeDetailView.swift › `DocumentsTab.body` (`SplitPanes "split.documents"`) | drawing only | tested (the list beside the document, its edge dragged: ideal 280, at least 200 and 320; closed and opened; kept apart from the other tabs) · 2026-12-14 (BUG-072): the fold is upstream's chevron at the top of the divider, there with or without an item shown, and a 22-pt strip with it while the list is closed (`Shell::beside_list`); until then it was a "Hide List" word in the viewer's header only, missing with nothing shown and gone for good once the list was closed and the viewer closed |
 | DO-02 | Empty state "No documents" (no documents and no folders) | NodeDetailView.swift › `DocumentsTab.body` | drawing only | tested |
 | DO-03 | New ▸ Word Document… (asks a name; creates, selects and opens it) | NodeDetailView.swift › `listBar`, `create()` | `model.newDocument(in:name:)`, `model.openFile` | tested (New ▸ Word Document…, the name asked; made, chosen among the documents and opened in its program) |
 | DO-04 | New ▸ Excel Workbook… | NodeDetailView.swift › `listBar`, `create()` | `model.newDocument(in:name:)` | tested |
@@ -298,7 +298,7 @@ Hot-key action names are the `ShortcutAction` cases (`WorktreeKit/Shortcuts.swif
 
 | # | Screen or action | Swift source | Model call | GPUI app |
 |---|---|---|---|---|
-| F-01 | Split: list (ideal 520, min 300, collapsible) / preview (min 300) | FilesTab.swift › `FilesTab` (`SplitPanes "split.files"`) | drawing only | tested (ideal 520, at least 300 and 300; the width kept; closed and opened) |
+| F-01 | Split: list (ideal 520, min 300, collapsible) / preview (min 300) | FilesTab.swift › `FilesTab` (`SplitPanes "split.files"`) | drawing only | tested (ideal 520, at least 300 and 300; the width kept; closed and opened) · 2026-12-14 (BUG-072): the fold is upstream's chevron at the top of the divider, there with or without an item shown, and a 22-pt strip with it while the list is closed (`Shell::beside_list`); until then it was a "Hide List" word in the viewer's header only, missing with nothing shown and gone for good once the list was closed and the viewer closed |
 | F-02 | View picker Tree / List (List = files only, with parent path) | FilesTab.swift › `FilesTab` | drawing only | tested |
 | F-03 | Filter menu ▸ Everything | FilesTab.swift › `FilesTab` | drawing only | tested |
 | F-04 | Filter menu ▸ Not Marked | FilesTab.swift › `FilesTab` | drawing only | tested (a folder is listed for what it holds) |
@@ -355,7 +355,7 @@ Hot-key action names are the `ShortcutAction` cases (`WorktreeKit/Shortcuts.swif
 
 | # | Screen or action | Swift source | Model call | GPUI app |
 |---|---|---|---|---|
-| E-01 | Split: list (ideal 340, min 240, collapsible) / reading pane (min 360) | EmailsTab.swift › `EmailsTab` (`SplitPanes "split.emails"`) | drawing only | tested (ideal 340, at least 240 and 360; the width kept apart; closed) |
+| E-01 | Split: list (ideal 340, min 240, collapsible) / reading pane (min 360) | EmailsTab.swift › `EmailsTab` (`SplitPanes "split.emails"`) | drawing only | tested (ideal 340, at least 240 and 360; the width kept apart; closed) · 2026-12-14 (BUG-072): the fold is upstream's chevron at the top of the divider, there with or without an item shown, and a 22-pt strip with it while the list is closed (`Shell::beside_list`); until then it was a "Hide List" word in the viewer's header only, missing with nothing shown and gone for good once the list was closed and the viewer closed |
 | E-02 | Bar: New Folder… | MailFolders.swift › `NewMailFolderButton` | `model.sheet = .mailFolder(.new)` | tested |
 | E-03 | Bar: Expand All (when a conversation has >1 message) | EmailsTab.swift › `EmailsTab` | drawing only | tested |
 | E-04 | Bar: Collapse All | EmailsTab.swift › `collapseAll()` | drawing only | tested (what was chosen inside a conversation is the conversation after) |

@@ -226,23 +226,101 @@ fn the_list_beside_a_file_keeps_its_width_and_can_be_closed(cx: &mut TestAppCont
     settle(window, &shell, cx);
     let store = cx.update(|cx| cx.global::<worktrail_gpui::keys::Keys>().store());
     // The width the list was left at, for Files.
-    worktrail_view::memory::Store::put(&*store, "view.split.files", worktrail_view::memory::StoredValue::Number(300.)).unwrap();
+    worktrail_view::memory::Store::put(&*store, "view.split.files", worktrail_view::memory::StoredValue::Number(340.)).unwrap();
     go(window, &shell, cx, |window, cx| window.click(format!("node-{node}"), cx));
     go(window, &shell, cx, |window, cx| window.click("tab-files", cx));
     go(window, &shell, cx, |window, cx| window.click("file-0", cx));
     go(window, &shell, cx, |window, cx| {
         let row = window.find("file-0").bounds();
-        assert!((f32::from(row.size.width) - 300.).abs() < 2., "{row:?}");
-        assert_eq!(window.find("list-toggle").label(), Some("Hide List"));
+        assert!((f32::from(row.size.width) - 340.).abs() < 2., "{row:?}");
+        assert_eq!(window.find("list-toggle").label(), Some("Hide the list"));
         window.click("list-toggle", cx);
     });
     go(window, &shell, cx, |window, cx| {
         assert!(window.try_find("file-0").is_none());
-        assert_eq!(window.find("list-toggle").label(), Some("Show List"));
+        assert_eq!(window.find("list-toggle").label(), Some("Show the list"));
         window.click("list-toggle", cx);
     });
     assert_eq!(worktrail_view::memory::Store::flag(&*store, "view.split.files.closed"), Some(false));
-    go(window, &shell, cx, |window, _| assert!(window.try_find("file-0").is_some()));
+    go(window, &shell, cx, |window, _| {
+        let row = window.find("file-0").bounds();
+        assert!((f32::from(row.size.width) - 340.).abs() < 2., "opened again at the kept width: {row:?}");
+    });
+}
+
+#[gpui_kit::test]
+fn the_list_can_be_closed_and_opened_with_nothing_shown_beside_it(cx: &mut TestAppContext) {
+    // Upstream's fold is on the divider whatever is beside the list (BUG-072): with no item chosen too, and with the
+    // list closed and nothing shown, so that a closed list can always be brought back.
+    let bench = Bench::new("smalls-fold");
+    bench.run(&["init"]);
+    let node = bench.node("/", "Case", "project");
+    bench.run(&["email", "add", &format!("@{node}"), "m1"]);
+    let folder = PathBuf::from(bench.run(&["node", "show", &format!("@{node}")])["folder"].as_str().unwrap());
+    std::fs::write(folder.join("a.txt"), "a").unwrap();
+    std::fs::create_dir_all(folder.join("_documents")).unwrap();
+    std::fs::write(folder.join("_documents/d.txt"), "d").unwrap();
+    let (window, shell) = open(&bench, cx);
+    settle(window, &shell, cx);
+    let store = cx.update(|cx| cx.global::<worktrail_gpui::keys::Keys>().store());
+    go(window, &shell, cx, |window, cx| window.click(format!("node-{node}"), cx));
+    for (tab, row, key) in [("tab-files", "file-0", "view.split.files.closed"), ("tab-documents", "document-0", "view.split.documents.closed"), ("tab-emails", "email-0", "view.split.emails.closed")] {
+        go(window, &shell, cx, |window, cx| window.click(tab, cx));
+        go(window, &shell, cx, |window, cx| {
+            assert!(window.try_find("pane-said").is_some(), "{tab}: nothing is shown beside the list");
+            assert_eq!(window.find("list-toggle").label(), Some("Hide the list"), "{tab}");
+            window.click("list-toggle", cx);
+        });
+        assert_eq!(worktrail_view::memory::Store::flag(&*store, key), Some(true), "{tab}");
+        go(window, &shell, cx, |window, cx| {
+            assert!(window.try_find(row).is_none(), "{tab}: the list is closed");
+            assert_eq!(window.find("list-toggle").label(), Some("Show the list"), "{tab}");
+            window.click("list-toggle", cx);
+        });
+        go(window, &shell, cx, |window, _| assert!(window.try_find(row).is_some(), "{tab}: the list is back"));
+    }
+    // Closed while a file is shown, then the file closed: the button is still there.
+    go(window, &shell, cx, |window, cx| window.click("tab-files", cx));
+    go(window, &shell, cx, |window, cx| window.click("file-0", cx));
+    go(window, &shell, cx, |window, cx| window.click("list-toggle", cx));
+    go(window, &shell, cx, |window, cx| window.click("close-shown", cx));
+    go(window, &shell, cx, |window, cx| {
+        assert!(window.try_find("file-0").is_none());
+        assert_eq!(window.find("list-toggle").label(), Some("Show the list"));
+        window.click("list-toggle", cx);
+    });
+    go(window, &shell, cx, |window, _| {
+        let row = window.find("file-0").bounds();
+        assert!((f32::from(row.size.width) - 520.).abs() < 2., "opened again at the kept width (the ideal): {row:?}");
+    });
+}
+
+#[gpui_kit::test]
+fn the_project_explorer_is_put_away_and_brought_back_by_its_button(cx: &mut TestAppContext) {
+    // REQ-234: a button on the Project Explorer's line, as a list's, does what its hot key does; put away, a strip
+    // keeps the button that brings it back.
+    let bench = Bench::new("smalls-explorer-fold");
+    bench.run(&["init"]);
+    let node = bench.node("/", "Case", "project");
+    let (window, shell) = open(&bench, cx);
+    settle(window, &shell, cx);
+    let row = || gpui_kit::SharedString::from(format!("node-{node}"));
+    // With no node shown it cannot be put away: there would be nothing else in the window.
+    go(window, &shell, cx, |window, _| assert!(window.try_find("explorer-toggle").is_none()));
+    go(window, &shell, cx, |window, cx| window.click(row(), cx));
+    go(window, &shell, cx, |window, cx| {
+        assert_eq!(window.find("explorer-toggle").label(), Some("Hide the Project Explorer"));
+        window.click("explorer-toggle", cx);
+    });
+    let store = cx.update(|cx| cx.global::<worktrail_gpui::keys::Keys>().store());
+    assert_eq!(worktrail_view::memory::Store::flag(&*store, "view.explorer.hidden"), Some(true));
+    go(window, &shell, cx, |window, cx| {
+        assert!(window.try_find(row()).is_none(), "put away");
+        assert_eq!(window.find("explorer-toggle").label(), Some("Show the Project Explorer"));
+        window.click("explorer-toggle", cx);
+    });
+    assert_ne!(worktrail_view::memory::Store::flag(&*store, "view.explorer.hidden"), Some(true));
+    go(window, &shell, cx, |window, _| assert!(window.try_find(row()).is_some(), "brought back"));
 }
 
 #[gpui_kit::test]
